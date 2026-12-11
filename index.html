@@ -324,6 +324,41 @@ footer{color:#8f9b94;border-top:1px solid #ffffff13}
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 
+
+/* Readability and responsive request-form refinements */
+body{color:#f4f7f5}
+.hero-copy>p,.section-title p,.project-info p,.crm-copy p,.process p,.request-heading p,.contact-row p{color:#c1cbc6}
+.links{color:#d2dad6}
+.eyebrow{color:#d3dfd8}
+.service p{color:#bdc8c2}
+.disclaimer,footer{color:#aab5af}
+.form-intro p,.form-note{color:#bac5bf}
+.field label{color:#edf3ef;font-weight:600}
+.field input,.field select,.field textarea{color:#f7faf8;background:rgba(3,6,6,.68);border-color:#ffffff30}
+.field input::placeholder,.field textarea::placeholder{color:#a7b3ac}
+.field select option{background:#121917;color:#f5f8f6}
+.form-shell{width:min(100%,760px);margin-inline:auto}
+.request-progress{direction:rtl}
+.request-step.form-grid{min-width:0;width:100%}
+.request-step .field{min-width:0}
+.request-step .form-submit{grid-column:1/-1}
+.selected-service{color:#edf4ef;background:#ffffff10;border-color:#ffffff2b}
+.back-step{color:#d0dad4}
+@media(max-width:700px){
+ .request-progress{max-width:100%;gap:7px;font-size:.68rem}
+ .progress-step{gap:5px}
+ .progress-track{max-width:30px}
+ .form-shell{padding:19px 14px}
+ .form-intro{align-items:flex-start}
+ .form-grid{grid-template-columns:minmax(0,1fr)}
+ .request-step.form-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:13px}
+ .request-step .field,.request-step .field.full{grid-column:1/-1}
+ .field input,.field select,.field textarea{width:100%;min-height:54px;font-size:16px}
+ .field textarea{min-height:112px}
+ .form-submit{width:100%;min-height:56px}
+ .back-step{width:100%;min-height:44px}
+}
+
 </style>
 </head>
 <body>
@@ -366,6 +401,13 @@ footer{color:#8f9b94;border-top:1px solid #ffffff13}
 <div class="request-progress" aria-label="خطوات تقديم الطلب"><span class="progress-step current" id="progressOne"><i>1</i> اختيار الخدمة</span><span class="progress-track"></span><span class="progress-step" id="progressTwo"><i>2</i> بيانات التواصل</span></div>
 <form id="leadForm" class="form-grid" action="https://formsubmit.co/ajax/aaurenixa@gmail.com" method="POST">
 <input type="hidden" name="_subject" value="طلب خدمة جديد - AURENIXA"><input type="hidden" name="_url" value="https://aurenixaai.life/"><input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+<input type="hidden" name="رابط الصفحة" id="leadPageUrl">
+<input type="hidden" name="مصدر الزيارة" id="leadReferrer">
+<input type="hidden" name="UTM Source" id="leadUtmSource">
+<input type="hidden" name="UTM Medium" id="leadUtmMedium">
+<input type="hidden" name="UTM Campaign" id="leadUtmCampaign">
+<input type="hidden" name="منصة الوصول" id="leadTrafficSource">
+<input type="hidden" name="وقت الإرسال" id="leadSubmittedAt">
 <div id="requestStepOne" class="request-step field full">
 <label for="service">شنو الخدمة اللي تحتاجها؟</label>
 <select id="service" name="الخدمة المطلوبة" required><option value="">اختَر الخدمة الأقرب لاحتياجك</option><option>موقع إلكتروني أو متجر</option><option>تصاميم إعلانية ومنشورات</option><option>فيديو إعلاني قصير / Reels / TikTok</option><option>إدارة حملات إعلانية</option><option>هوية بصرية وشعار</option><option>نظام CRM وإدارة العملاء</option><option>أتمتة وذكاء اصطناعي</option><option>كل الخدمات / باقة متكاملة</option><option>أحتاج مساعدة في اختيار الخدمة</option></select>
@@ -406,19 +448,37 @@ const continueButton=document.getElementById('continueRequest');
 const submit=document.getElementById('leadSubmit');
 const progressOne=document.getElementById('progressOne');
 const progressTwo=document.getElementById('progressTwo');
+const industrySelect=document.getElementById('industry');
+const nameInput=document.getElementById('name');
+const phoneInput=document.getElementById('phone');
+[industrySelect,nameInput,phoneInput].forEach(field=>field.required=false);
 continueButton.addEventListener('click',()=>{
  if(!serviceSelect.value){serviceSelect.reportValidity();return;}
  document.getElementById('selectedService').textContent='الخدمة المختارة: '+serviceSelect.value;
  stepOne.hidden=true;stepTwo.hidden=false;
+ [industrySelect,nameInput,phoneInput].forEach(field=>field.required=true);
  progressOne.classList.remove('current');progressOne.classList.add('done');
  progressTwo.classList.add('current');
- document.getElementById('industry').focus();
+ industrySelect.focus();
 });
 document.getElementById('backRequest').addEventListener('click',()=>{
  stepTwo.hidden=true;stepOne.hidden=false;
+ [industrySelect,nameInput,phoneInput].forEach(field=>field.required=false);
  progressTwo.classList.remove('current');progressOne.classList.remove('done');progressOne.classList.add('current');
  serviceSelect.focus();
 });
+// Capture non-sensitive campaign attribution for the lead record.
+const trackingParams=new URLSearchParams(window.location.search);
+document.getElementById('leadPageUrl').value=window.location.href;
+document.getElementById('leadReferrer').value=document.referrer||'Direct';
+document.getElementById('leadUtmSource').value=trackingParams.get('utm_source')||'';
+document.getElementById('leadUtmMedium').value=trackingParams.get('utm_medium')||'';
+document.getElementById('leadUtmCampaign').value=trackingParams.get('utm_campaign')||'';
+const ref=(document.referrer||'').toLowerCase();
+document.getElementById('leadTrafficSource').value=trackingParams.get('utm_source')||(
+ ref.includes('instagram')?'Instagram':ref.includes('tiktok')?'TikTok':ref.includes('facebook')?'Facebook':ref?'Referral':'Direct'
+);
+document.getElementById('leadSubmittedAt').value=new Date().toISOString();
 form.addEventListener('submit',async event=>{
  event.preventDefault();
  if(!form.reportValidity()) return;
