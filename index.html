@@ -61,7 +61,7 @@ section{padding:100px 0}.section-head{display:flex;align-items:end;justify-conte
 <button class="btn form-submit" id="submitBtn" type="submit">إرسال طلب المشروع ↗</button><div class="form-note">نستخدم بياناتك للتواصل بخصوص هذا الطلب فقط.</div><div id="formStatus" class="form-status" role="status" aria-live="polite" hidden></div>
 </form></div></div></section>
 <section class="contact"><div class="wrap contact-row"><div><div class="eyebrow">AURENIXA · بغداد، العراق</div><h2>خلّينا نصنع شي مختلف.</h2><p>للاستفسارات والتعاون: aaurenixa@gmail.com</p></div><div class="socials"><a href="mailto:aaurenixa@gmail.com">البريد الإلكتروني ↗</a><a href="https://www.instagram.com/aaurenixa/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.tiktok.com/@aurenixaiq" target="_blank" rel="noopener">TikTok ↗</a></div></div></section>
-</main><footer><div class="wrap foot"><span>© 2026 AURENIXA. جميع الحقوق محفوظة.</span><span>Designed with intent in Baghdad.</span></div></footer>
+</main><footer><div class="wrap foot"><span>© 2026 AURENIXA. جميع الحقوق محفوظة.</span><span>AURENIXA — نصنع حضورك الرقمي.</span></div></footer>
 <script>
 document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));button.classList.add('active');const f=button.dataset.filter;document.querySelectorAll('.work-card').forEach(card=>card.hidden=f!=='all'&&card.dataset.kind!==f)}));
 const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
