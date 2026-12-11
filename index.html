@@ -478,13 +478,14 @@ const ref=(document.referrer||'').toLowerCase();
 document.getElementById('leadTrafficSource').value=trackingParams.get('utm_source')||(
  ref.includes('instagram')?'Instagram':ref.includes('tiktok')?'TikTok':ref.includes('facebook')?'Facebook':ref?'Referral':'Direct'
 );
-document.getElementById('leadSubmittedAt').value=new Date().toISOString();
+
 form.addEventListener('submit',async event=>{
  event.preventDefault();
  if(!form.reportValidity()) return;
  statusBox.hidden=true;statusBox.classList.remove('error');
  submit.disabled=true;submit.textContent='جارٍ إرسال طلبك...';
  try{
+  document.getElementById('leadSubmittedAt').value=new Date().toISOString();
   const payload=Object.fromEntries(new FormData(form).entries());
   const response=await fetch('https://formsubmit.co/ajax/aaurenixa@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)});
   const result=await response.json();
