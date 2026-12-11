@@ -52,37 +52,33 @@ header{position:sticky;top:0;z-index:20;background:#080b13eF;border-bottom:1px s
 @media(max-width:620px){.workgrid{grid-template-columns:1fr}.workvisual{height:270px}}
 
 
-.form-status{grid-column:1/-1;padding:22px;border:1px solid #6b9f82;border-radius:14px;background:#163126;color:#d8f6e5;text-align:center;font-weight:600}.form-status.error{border-color:#a96a6a;background:#351d24;color:#ffe1e1}.form-status[hidden]{display:none}
-
-/* Refined glassmorphism layer */
-:root{--glass:rgba(20,29,46,.52);--glass-strong:rgba(17,26,43,.76);--glass-line:rgba(226,213,185,.20);--glass-blur:18px}
-body{background:radial-gradient(ellipse at 82% 8%,rgba(124,92,190,.18),transparent 32%),radial-gradient(ellipse at 12% 44%,rgba(65,153,166,.12),transparent 34%),linear-gradient(145deg,#070b13 0%,#0b1220 48%,#080d17 100%);background-attachment:fixed}
-header{background:rgba(7,11,19,.58);border-bottom:1px solid rgba(255,255,255,.10);backdrop-filter:blur(24px) saturate(155%);-webkit-backdrop-filter:blur(24px) saturate(155%)}
-.brand{letter-spacing:2.4px}.logo{border:1px solid #fff5;box-shadow:0 6px 28px #d6b36b25,inset 0 1px 0 #fff9}
-.navlinks a{transition:color .2s ease,opacity .2s ease}.navlinks a:hover{color:#f3d89e}
-.navbtn{background:rgba(229,194,125,.07);backdrop-filter:blur(12px);transition:.2s}.navbtn:hover{background:rgba(229,194,125,.16)}
-.hero{background:radial-gradient(ellipse at 76% 34%,rgba(111,83,171,.32),transparent 38%),radial-gradient(ellipse at 18% 72%,rgba(42,132,147,.20),transparent 40%),linear-gradient(135deg,rgba(8,13,24,.92),rgba(14,24,42,.88))}
-.hero:before{opacity:.55}.hero p{color:#c3ccda}
-.btn{box-shadow:0 8px 26px rgba(205,166,99,.13)}.btn.secondary{background:rgba(255,255,255,.055);border-color:rgba(255,255,255,.23);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-.card,.workcard,.formbox,.dashboard,.feature,.glass,.floatcard{background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.035));border:1px solid var(--glass-line);backdrop-filter:blur(var(--glass-blur)) saturate(145%);-webkit-backdrop-filter:blur(var(--glass-blur)) saturate(145%);box-shadow:0 18px 55px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.10)}
-.card:hover,.workcard:hover{background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.055));border-color:rgba(229,194,125,.48)}
-.showcase{background:linear-gradient(180deg,rgba(17,25,41,.48),rgba(7,11,19,.40))}
-.workmeta{background:rgba(10,17,29,.48);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-.crm{background:radial-gradient(ellipse at 10% 45%,rgba(35,91,91,.18),transparent 42%),rgba(10,17,28,.32)}
-.crm .feature{background:rgba(255,255,255,.055)}
-.crm .dashboard{background:linear-gradient(145deg,rgba(32,56,66,.72),rgba(13,24,38,.68))}
-.formbox{background:linear-gradient(145deg,rgba(28,42,64,.70),rgba(12,19,32,.68));border-color:rgba(229,194,125,.32)}
-.field input,.field select,.field textarea{background:rgba(5,12,23,.52);border-color:rgba(190,205,222,.27);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.field input:focus,.field select:focus,.field textarea:focus{background:rgba(12,22,36,.78)}
-.contact{background:rgba(17,28,44,.48);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
-.socials a{background:rgba(255,255,255,.045);backdrop-filter:blur(12px);transition:.2s}.socials a:hover{background:rgba(229,194,125,.10)}
-footer{background:rgba(5,9,16,.48)}
-.sectionhead h2{letter-spacing:-.7px}.sectionhead p{line-height:2}
-.workvisual{isolation:isolate}.worktag{backdrop-filter:blur(8px)}
-.form-status{background:rgba(22,49,38,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
-@media(max-width:620px){header{background:rgba(7,11,19,.82)}.navlinks{scrollbar-width:none}.navlinks::-webkit-scrollbar{display:none}.hero-inner{gap:12px}.card{padding:21px}.workmeta{padding:17px}}
-@media(prefers-reduced-transparency:reduce){.card,.workcard,.formbox,.dashboard,.feature,.contact,header{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(15,23,37,.96)}}
-
+/* Refined mobile project request panel */
+.request{position:relative;overflow:hidden;padding:clamp(54px,8vw,100px) 0}
+.request-intro{max-width:760px;margin:0 auto 26px;text-align:center;position:relative}
+.request-intro h2{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.35;margin:10px 0;background:linear-gradient(100deg,#fff5df,#e5c27d 50%,#b7a0fa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.request-intro p{color:#bac5d5;margin:0;font-size:.96rem}
+.formbox{max-width:780px;padding:clamp(20px,4vw,38px);border-radius:26px}
+.formhead{text-align:right;margin-bottom:22px}.formhead h2{font-size:1.2rem;margin:0 0 4px}.formhead p{font-size:.84rem}
+.formgrid{gap:17px}.field{gap:8px}.field label{font-size:.83rem}
+.field input,.field select,.field textarea{min-height:54px;border-radius:13px;padding:14px 15px;font-size:.93rem}
+.field textarea{min-height:115px}.submit{min-height:56px;border-radius:14px;font-size:.96rem}
+.form-status{grid-column:1/-1;padding:22px;border:1px solid #6b9f82;border-radius:14px;background:rgba(22,49,38,.78);color:#d8f6e5;text-align:center;font-weight:600;backdrop-filter:blur(16px)}
+.form-status.error{border-color:#a96a6a;background:#351d24;color:#ffe1e1}.form-status[hidden]{display:none}
+@media(max-width:620px){
+ .request{padding:48px 0 58px}
+ .request-intro{margin:0 0 18px;text-align:right}
+ .request-intro h2{font-size:1.95rem;margin:8px 0}
+ .request-intro p{font-size:.86rem;max-width:310px}
+ .formbox{width:100%;padding:20px 16px 18px;border-radius:21px}
+ .formhead{margin-bottom:17px}.formhead h2{font-size:1.08rem}
+ .formgrid{grid-template-columns:minmax(0,1fr);gap:13px}
+ .field,.field.full{grid-column:1/-1;min-width:0}
+ .field label{font-size:.8rem}
+ .field input,.field select,.field textarea{width:100%;min-width:0;min-height:52px;font-size:16px;padding:13px;border-radius:12px}
+ .field textarea{min-height:104px}
+ .submit,.note{grid-column:1/-1;width:100%}.submit{min-height:54px;margin-top:3px}
+ .note{font-size:.7rem;line-height:1.8}
+}
 </style></head>
 <body>
 <header><div class="wrap"><nav><a class="brand" href="#home"><span class="logo">A</span>AURENIXA</a><div class="navlinks"><a href="#services">الخدمات</a><a href="#work">أعمالنا</a><a href="#crm">حلول الشركات</a><a href="#process">كيف نعمل</a><a href="#request">اطلب خدمتك</a></div><a class="navbtn" href="#request">ابدأ مشروعك ←</a></nav></div></header>
@@ -112,7 +108,10 @@ footer{background:rgba(5,9,16,.48)}
 
 <section class="crm" id="crm"><div class="wrap crmgrid"><div><div class="sectionhead"><div class="eyebrow">للشركات والفرق</div><h2>عملاؤك، فريقك، ومبيعاتك — بصورة أوضح.</h2><p>نساعدك على تجهيز CRM مناسب لطبيعة شركتك حتى لا تضيع الاستفسارات والمتابعات بين الرسائل والجداول.</p></div><div class="crmfeatures"><div class="feature"><b class="tick">✓</b><div><b>قاعدة عملاء منظمة</b><div style="color:var(--muted);font-size:.86rem">سجل موحد للعملاء وبيانات التواصل.</div></div></div><div class="feature"><b class="tick">✓</b><div><b>مسار المبيعات</b><div style="color:var(--muted);font-size:.86rem">متابعة الفرص والعروض ومراحل إتمام الصفقات.</div></div></div><div class="feature"><b class="tick">✓</b><div><b>مهام وتقارير</b><div style="color:var(--muted);font-size:.86rem">تذكيرات للفريق ونظرة أوضح على سير العمل.</div></div></div></div><div class="actions"><a class="btn" href="#request" data-service="نظام CRM وإدارة العملاء">اطلب نظام CRM ↗</a></div></div><div class="dashboard"><div class="dashhead"><b>لوحة إدارة العملاء</b><small>تصور توضيحي</small></div><div class="stats"><div class="stat"><small>عملاء جدد</small><b>+24</b></div><div class="stat"><small>فرص متابعة</small><b>18</b></div><div class="stat"><small>مهام اليوم</small><b>07</b></div></div><div class="bars"><i></i><i style="width:82%"></i><i style="width:69%"></i><i style="width:92%"></i></div></div></div></section>
 
-<section id="process"><div class="wrap"><div class="sectionhead center"><div class="eyebrow">رحلة العمل</div><h2>من الفكرة إلى الإطلاق.</h2><p>خطوات واضحة وتواصل مباشر في كل مرحلة.</p></div><div class="grid steps"><article class="step"><h3>نستمع لاحتياجك</h3><p>ترسل تفاصيل مشروعك ونفهم هدفك وطبيعة نشاطك.</p></article><article class="step"><h3>نحدد الحل والنطاق</h3><p>نقترح المخرجات والمدة والتكلفة قبل بدء التنفيذ.</p></article><article class="step"><h3>نصمم ونسلّم</h3><p>ننّفذ العمل ونعرضه للمراجعة وفق <form id="leadForm" class="formgrid" action="https://formsubmit.co/ajax/aaurenixa@gmail.com" method="POST">
+<section id="process"><div class="wrap"><div class="sectionhead center"><div class="eyebrow">رحلة العمل</div><h2>من الفكرة إلى الإطلاق.</h2><p>خطوات واضحة وتواصل مباشر في كل مرحلة.</p></div><div class="grid steps"><article class="step"><h3>نستمع لاحتياجك</h3><p>ترسل تفاصيل مشروعك ونفهم هدفك وطبيعة نشاطك.</p></article><article class="step"><h3>نحدد الحل والنطاق</h3><p>نقترح المخرجات والمدة والتكلفة قبل بدء التنفيذ.</p></article><article class="step"><h3>نصمم ونسلّم</h3><p>ننّفذ العمل ونعرضه للمراجعة وفق الاتفاق.</p></article></div></div></section>
+
+<section class="request" id="request"><div class="wrap"><div class="request-intro"><div class="eyebrow">خلّينا نبدأ</div><h2>صمّم مشروعك الآن.</h2><p>اختَر الخدمة وشاركنا فكرتك، وخلي الباقي علينا.</p></div><div class="formbox"><div class="formhead"><div class="eyebrow">خلّينا نبدأ</div><h2>احكِ لنا عن مشروعك.</h2><p>املأ النموذج وسنراجع طلبك ونتواصل معك.</p></div>
+<form id="leadForm" class="formgrid" action="https://formsubmit.co/ajax/aaurenixa@gmail.com" method="POST">
 <input type="hidden" name="_subject" value="طلب خدمة جديد - AURENIXA"><input type="hidden" name="_url" value="https://aurenixaai.life/"><input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
 <div class="field full"><label for="service">الخدمة المطلوبة *</label><select id="service" name="الخدمة المطلوبة" required><option value="">اختر الخدمة</option><option>تصميم وتطوير موقع إلكتروني</option><option>إعلان إنستغرام</option><option>إعلان فيسبوك</option><option>إعلان تيك توك</option><option>إعلانات على جميع المنصات</option><option>فيديوهات قصيرة ومحتوى</option><option>هوية بصرية وتصميم شعار</option><option>نظام CRM وإدارة العملاء</option><option>أتمتة وحلول ذكاء اصطناعي</option><option>استشارة أو خدمة أخرى</option></select></div>
 <div class="field"><label for="industry">مجال العمل *</label><select id="industry" name="مجال العمل" required><option value="">اختر المجال</option><option>مطعم أو كافيه</option><option>متجر أو تجارة إلكترونية</option><option>شركة أو خدمات مهنية</option><option>عقارات</option><option>تعليم أو تدريب</option><option>صحة وجمال</option><option>صناعة أو تجهيزات</option><option>مجال آخر</option></select></div>
@@ -120,10 +119,8 @@ footer{background:rgba(5,9,16,.48)}
 <div class="field"><label for="phone">رقم الهاتف *</label><input id="phone" name="رقم الهاتف" type="tel" autocomplete="tel" maxlength="30" required placeholder="+964 …"></div>
 <div class="field"><label for="email">البريد الإلكتروني</label><input id="email" name="email" type="email" autocomplete="email" maxlength="120" placeholder="name@example.com"></div>
 <div class="field full"><label for="details">تفاصيل إضافية</label><textarea id="details" name="تفاصيل الطلب" maxlength="1200" placeholder="شنو تحب نجهز لك؟"></textarea></div>
-<button class="btn submit" id="leadSubmit" type="submit">إرسال الطلب　↗</button><div class="note">لن يظهر رقم هاتف الوكالة ولن يتم تحويلك إلى واتساب. تُستخدم بياناتك للتواصل بخصوص طلبك فقط.</div>
-<div id="leadStatus" class="form-status full" role="status" aria-live="polite" hidden></div></form>صيل الطلب" maxlength="1200" placeholder="شنو تحب نجهز لك؟"></textarea></div>
-<button class="btn submit" type="submit">إرسال الطلب　↗</button><div class="note">لن يظهر رقم هاتف الوكالة ولن يتم تحويلك إلى واتساب. تُستخدم بياناتك للتواصل بخصوص طلبك فقط.</div>
-</form></div></div></section>
+<button class="btn submit" id="leadSubmit" type="submit">إرسال طلب المشروع　↗</button><div class="note">لن يظهر رقم هاتف الوكالة ولن يتم تحويلك إلى واتساب. تُستخدم بياناتك للتواصل بخصوص طلبك فقط.</div>
+<div id="leadStatus" class="form-status full" role="status" aria-live="polite" hidden></div></form></div></div></section>
 
 <section class="contact"><div class="wrap contactrow"><div><div class="eyebrow">AURENIXA · بغداد، العراق</div><h2>جاهز تطور مشروعك؟</h2><p>تواصل معنا وابدأ من هنا.</p></div><div class="socials"><a href="mailto:aaurenixa@gmail.com">✉ البريد الإلكتروني</a><a href="https://www.instagram.com/aaurenixa/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@aurenixaiq" target="_blank" rel="noopener">TikTok</a></div></div></section>
 </main><footer><div class="wrap foot"><span>© 2026 AURENIXA. جميع الحقوق محفوظة.</span><span>صُنع في بغداد ✦</span></div></footer>
@@ -133,32 +130,23 @@ const leadForm=document.getElementById('leadForm');
 const leadStatus=document.getElementById('leadStatus');
 const leadSubmit=document.getElementById('leadSubmit');
 leadForm.addEventListener('submit',async(event)=>{
-  event.preventDefault();
-  if(!leadForm.reportValidity()) return;
-  leadStatus.hidden=true;
-  leadStatus.classList.remove('error');
-  leadSubmit.disabled=true;
-  leadSubmit.textContent='جارٍ إرسال طلبك...';
-  try{
-    const payload=Object.fromEntries(new FormData(leadForm).entries());
-    const response=await fetch('https://formsubmit.co/ajax/aaurenixa@gmail.com',{
-      method:'POST',
-      headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify(payload)
-    });
-    const result=await response.json();
-    if(String(result.success)!=='true') throw new Error('submission_not_confirmed');
-    leadForm.querySelectorAll('.field,.note,#leadSubmit').forEach(el=>el.hidden=true);
-    leadStatus.textContent='تم إرسال الطلب، سيتم التواصل معك في أقرب وقت.';
-    leadStatus.hidden=false;
-    leadForm.reset();
-  }catch(error){
-    leadStatus.textContent='تعذّر إرسال الطلب حالياً. يرجى المحاولة مرة أخرى بعد قليل.';
-    leadStatus.classList.add('error');
-    leadStatus.hidden=false;
-    leadSubmit.disabled=false;
-    leadSubmit.textContent='إعادة المحاولة';
-  }
+ event.preventDefault();
+ if(!leadForm.reportValidity()) return;
+ leadStatus.hidden=true;leadStatus.classList.remove('error');
+ leadSubmit.disabled=true;leadSubmit.textContent='جارٍ إرسال طلبك...';
+ try{
+  const payload=Object.fromEntries(new FormData(leadForm).entries());
+  const response=await fetch('https://formsubmit.co/ajax/aaurenixa@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)});
+  const result=await response.json();
+  if(String(result.success)!=='true') throw new Error('not_confirmed');
+  leadForm.querySelectorAll('.field,.note,#leadSubmit').forEach(el=>el.hidden=true);
+  leadStatus.textContent='تم إرسال الطلب، سيتم التواصل معك في أقرب وقت.';
+  leadStatus.hidden=false;leadForm.reset();
+ }catch(e){
+  leadStatus.textContent='تعذّر إرسال الطلب حالياً. يرجى المحاولة مرة أخرى بعد قليل.';
+  leadStatus.classList.add('error');leadStatus.hidden=false;
+  leadSubmit.disabled=false;leadSubmit.textContent='إعادة المحاولة';
+ }
 });
 </script>
 </body></html>
