@@ -363,6 +363,47 @@ body{color:#f4f7f5}
 .city-panel{padding:10px 0 55px}.city-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.city-card{padding:28px;display:grid;grid-template-columns:1fr 190px;align-items:center;gap:12px;min-height:250px}.city-card h2{margin:8px 0 2px;font-size:1.35rem}.city-card p{color:var(--muted);font-size:.82rem;margin:0}.analog-clock{width:190px;max-width:100%;filter:drop-shadow(0 15px 25px #0007);animation:clockFloat 7s ease-in-out infinite}.analog-clock svg{display:block;width:100%;overflow:visible}.clock-face{fill:rgba(9,17,31,.96);stroke:#e8c98b;stroke-width:2}.clock-ring{fill:none;stroke:#ffffff30;stroke-width:1}.major-tick{stroke:#e8c98b;stroke-width:3;stroke-linecap:round}.minor-tick{stroke:#ffffff66;stroke-width:1}.hour-hand,.minute-hand{stroke:#fff4db;stroke-width:5;stroke-linecap:round}.minute-hand{stroke-width:3.5}.second-hand{stroke:#8bdde7;stroke-width:1.5;stroke-linecap:round}.clock-pin{fill:#e8c98b}.clock-digital{font:700 1.3rem Manrope,sans-serif;color:var(--gold);font-variant-numeric:tabular-nums;margin-top:-8px}.clock-date{font-size:.72rem;color:var(--muted)}.weather-card{display:block}.weather-main{display:flex;align-items:center;gap:15px;margin:15px 0 4px}.weather-main strong{font:700 3.2rem Manrope,sans-serif;color:var(--gold)}.weather-symbol{font-size:3.2rem;filter:drop-shadow(0 8px 15px #e8c98b44)}.weather-meta{display:flex;gap:18px;margin:18px 0 12px;color:var(--muted);font-size:.8rem}.weather-meta b{color:#fff;margin-right:5px}.weather-card small{color:#8e9db2;font-size:.68rem}@keyframes clockFloat{50%{transform:translateY(-5px) rotate(1deg)}}
 @media(max-width:700px){.city-grid{grid-template-columns:1fr}.city-card{grid-template-columns:1fr 145px;padding:20px;min-height:210px}.analog-clock{width:145px}.city-card h2{font-size:1.1rem}.weather-main strong{font-size:2.7rem}}
 
+
+/* AURENIXA — final readability and compact city widgets */
+:root{--ink:#f3f6f4;--muted:#b7c2bc;--gold:#b9cbbf;--violet:#8ea79b;--cyan:#a8c9bd}
+body{color:#f3f6f4}
+.hero-copy>p,.section-title p,.service p,.project-info p,.crm-copy p,.process p,.request-heading p,.contact-row p{color:#c3cdc7}
+.links{color:#e0e7e3}
+.eyebrow{color:#d1ddd6}
+.service h3,.project-info h3,.section-title h2,.process h3,.crm-copy h2,.contact-row h2{color:#f2f6f3}
+.service,.project{background:rgba(255,255,255,.075);border-color:rgba(220,235,226,.18)}
+.service p,.project-info p,.disclaimer{color:#c1cbc5}
+.crm-point{color:#e2eae5;background:rgba(255,255,255,.075);border-color:#ffffff22}
+.field label{color:#e4ece7}
+.form-intro h3{color:#f4f7f5}
+.form-intro p,.form-note{color:#c0cbc4}
+.field input,.field select,.field textarea{background:rgba(5,10,9,.82);color:#f7faf8;border-color:#ffffff38}
+.field input::placeholder,.field textarea::placeholder{color:#b0bbb4}
+.city-panel{padding:18px 0 42px}
+.city-grid{width:min(900px,100%);grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.city-card{min-height:168px;padding:18px 20px;grid-template-columns:minmax(0,1fr) 112px;gap:8px;border-radius:22px}
+.city-card h2{font-size:1.05rem;color:#f2f6f3;margin:5px 0 2px}
+.city-card p{font-size:.72rem;color:#bdc9c2}
+.analog-clock{width:108px;filter:drop-shadow(0 8px 16px #0005)}
+.clock-digital{font-size:.92rem;color:#d4e0d9;margin-top:-3px}
+.clock-date{font-size:.64rem;color:#c0cbc4}
+.weather-main{gap:9px;margin:9px 0 2px}
+.weather-main strong{font-size:2rem;color:#d7e3dc}
+.weather-symbol{font-size:2rem;filter:none}
+.weather-meta{gap:12px;margin:10px 0 7px;color:#c1cbc5;font-size:.7rem;flex-wrap:wrap}
+.weather-meta b{color:#f0f5f2}
+.weather-card small{color:#aebbb4;font-size:.62rem}
+.city-card .eyebrow{font-size:.68rem}
+@media(max-width:700px){
+ .city-grid{grid-template-columns:1fr;gap:10px}
+ .city-card{min-height:140px;padding:15px 16px;grid-template-columns:minmax(0,1fr) 92px}
+ .analog-clock{width:88px}
+ .city-card h2{font-size:.98rem}
+ .weather-main strong{font-size:1.8rem}
+ .weather-symbol{font-size:1.8rem}
+ .weather-meta{gap:10px;font-size:.67rem}
+}
+
 </style>
 </head>
 <body>
