@@ -404,6 +404,15 @@ body{color:#f3f6f4}
  .weather-meta{gap:10px;font-size:.67rem}
 }
 
+
+/* Clear retry and form feedback states */
+.form-submit:disabled{opacity:1;cursor:wait;background:linear-gradient(125deg,#aebdb5,#81958a)!important;color:#14201b!important;border:1px solid #d5e0d9!important;box-shadow:0 8px 22px rgba(0,0,0,.25)!important}
+.form-submit:not(:disabled){background:linear-gradient(125deg,#e5eee8,#b8cbc0)!important;color:#14201b!important;border:1px solid #f3f7f4!important}
+.form-status.error{background:#421f27!important;color:#fff0f1!important;border:1px solid #d58a98!important;line-height:1.9}
+.form-status{font-size:clamp(.88rem,2.4vw,1.05rem)}
+.back-step{color:#e0e8e3!important}
+@media(max-width:700px){.form-submit{min-height:56px;font-size:1rem}.form-status{padding:17px 14px}}
+
 </style>
 </head>
 <body>
