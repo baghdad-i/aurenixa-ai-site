@@ -359,6 +359,10 @@ body{color:#f4f7f5}
  .back-step{width:100%;min-height:44px}
 }
 
+
+.city-panel{padding:10px 0 55px}.city-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.city-card{padding:28px;display:grid;grid-template-columns:1fr 190px;align-items:center;gap:12px;min-height:250px}.city-card h2{margin:8px 0 2px;font-size:1.35rem}.city-card p{color:var(--muted);font-size:.82rem;margin:0}.analog-clock{width:190px;max-width:100%;filter:drop-shadow(0 15px 25px #0007);animation:clockFloat 7s ease-in-out infinite}.analog-clock svg{display:block;width:100%;overflow:visible}.clock-face{fill:rgba(9,17,31,.96);stroke:#e8c98b;stroke-width:2}.clock-ring{fill:none;stroke:#ffffff30;stroke-width:1}.major-tick{stroke:#e8c98b;stroke-width:3;stroke-linecap:round}.minor-tick{stroke:#ffffff66;stroke-width:1}.hour-hand,.minute-hand{stroke:#fff4db;stroke-width:5;stroke-linecap:round}.minute-hand{stroke-width:3.5}.second-hand{stroke:#8bdde7;stroke-width:1.5;stroke-linecap:round}.clock-pin{fill:#e8c98b}.clock-digital{font:700 1.3rem Manrope,sans-serif;color:var(--gold);font-variant-numeric:tabular-nums;margin-top:-8px}.clock-date{font-size:.72rem;color:var(--muted)}.weather-card{display:block}.weather-main{display:flex;align-items:center;gap:15px;margin:15px 0 4px}.weather-main strong{font:700 3.2rem Manrope,sans-serif;color:var(--gold)}.weather-symbol{font-size:3.2rem;filter:drop-shadow(0 8px 15px #e8c98b44)}.weather-meta{display:flex;gap:18px;margin:18px 0 12px;color:var(--muted);font-size:.8rem}.weather-meta b{color:#fff;margin-right:5px}.weather-card small{color:#8e9db2;font-size:.68rem}@keyframes clockFloat{50%{transform:translateY(-5px) rotate(1deg)}}
+@media(max-width:700px){.city-grid{grid-template-columns:1fr}.city-card{grid-template-columns:1fr 145px;padding:20px;min-height:210px}.analog-clock{width:145px}.city-card h2{font-size:1.1rem}.weather-main strong{font-size:2.7rem}}
+
 </style>
 </head>
 <body>
@@ -373,6 +377,34 @@ body{color:#f4f7f5}
 </div></nav></div></header>
 <main>
 <section class="hero" id="home"><div class="wrap hero-grid"><div class="hero-copy"><div class="eyebrow">استوديو رقمي · بغداد، العراق</div><h1>خلّي مشروعك<br><span class="gradient">يبين بأفضل صورة.</span></h1><p>نساعد المطاعم والكافيهات والشركات على جذب عملاء أكثر بحضور رقمي مرتب: موقع يعرّف الناس بخدماتك، إعلانات توقف التمرير، فيديوهات قصيرة تعرض منتجاتك، ونظام ينظّم عملاءك.</p><div class="hero-actions"><a class="btn" href="#request">صمّم مشروعك الآن　↗</a><a class="btn ghost" href="#portfolio">شاهد نماذج التصميم</a></div><div class="hero-points"><span>مواقع إلكترونية</span><span>إعلانات وفيديوهات</span><span>CRM وأتمتة</span></div></div><div class="hero-art" aria-hidden="true"><div class="orbit"></div><div class="orbit two"></div><div class="halo"></div><div class="floating float-a"><b>IDEA → IMPACT</b><small>من الفكرة إلى الظهور</small></div><div class="floating float-b"><b>YOUR DIGITAL STUDIO</b><small>Design · Content · Systems</small></div></div></div></section>
+
+<section class="city-panel" aria-label="توقيت وطقس بغداد">
+ <div class="wrap city-grid">
+  <div class="city-card glass-panel">
+   <div><span class="eyebrow">بغداد · العراق</span><h2>الوقت في بغداد</h2><p>ساعة تناظرية مباشرة بتوقيت بغداد</p></div>
+   <div class="analog-clock" role="img" aria-label="ساعة تناظرية بتوقيت بغداد">
+    <svg viewBox="0 0 220 220" aria-hidden="true">
+     <circle cx="110" cy="110" r="101" class="clock-face"/><circle cx="110" cy="110" r="94" class="clock-ring"/>
+     <g class="clock-ticks"><line x1="110" y1="17" x2="110" y2="29" transform="rotate(0 110 110)" class="major-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(6 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(12 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(18 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(24 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="29" transform="rotate(30 110 110)" class="major-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(36 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(42 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(48 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(54 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="29" transform="rotate(60 110 110)" class="major-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(66 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(72 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(78 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(84 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="29" transform="rotate(90 110 110)" class="major-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(96 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(102 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(108 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(114 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="29" transform="rotate(120 110 110)" class="major-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(126 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(132 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(138 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(144 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="29" transform="rotate(150 110 110)" class="major-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(156 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(162 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(168 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(174 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="29" transform="rotate(180 110 110)" class="major-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(186 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(192 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(198 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(204 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="29" transform="rotate(210 110 110)" class="major-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(216 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(222 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(228 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(234 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="29" transform="rotate(240 110 110)" class="major-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(246 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(252 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(258 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(264 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="29" transform="rotate(270 110 110)" class="major-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(276 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(282 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(288 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(294 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="29" transform="rotate(300 110 110)" class="major-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(306 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(312 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(318 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(324 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="29" transform="rotate(330 110 110)" class="major-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(336 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(342 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(348 110 110)" class="minor-tick"/><line x1="110" y1="17" x2="110" y2="22" transform="rotate(354 110 110)" class="minor-tick"/></g>
+     <g id="clockHour"><line x1="110" y1="112" x2="110" y2="62" class="hour-hand"/></g>
+     <g id="clockMinute"><line x1="110" y1="112" x2="110" y2="39" class="minute-hand"/></g>
+     <g id="clockSecond"><line x1="110" y1="119" x2="110" y2="29" class="second-hand"/></g>
+     <circle cx="110" cy="110" r="5" class="clock-pin"/>
+    </svg>
+   </div>
+   <div class="clock-digital" id="baghdadTime">--:--:--</div>
+   <div class="clock-date" id="baghdadDate">جارٍ ضبط التوقيت...</div>
+  </div>
+  <div class="city-card glass-panel weather-card">
+   <span class="eyebrow">أجواء العاصمة</span><h2>طقس بغداد الآن</h2>
+   <div class="weather-main"><span class="weather-symbol" id="weatherIcon">☀</span><strong id="weatherTemp">--°</strong></div>
+   <p id="weatherCondition">جارٍ جلب حالة الطقس...</p>
+   <div class="weather-meta"><span>الرياح <b id="weatherWind">--</b></span><span>الرطوبة <b id="weatherHumidity">--</b></span></div>
+   <small id="weatherUpdated">البيانات من Open-Meteo</small>
+  </div>
+ </div>
+</section>
+
 <section id="services"><div class="wrap"><div class="section-title"><div class="eyebrow">شلون نكدر نساعدك؟</div><h2>اختَر الشي اللي يحتاجه مشروعك.</h2><p>كل خدمة إلها هدف واضح. وإذا محتار، اشرح لنا مشروعك ونساعدك تحدد البداية المناسبة.</p></div><div class="services">
 <article class="service"><div class="service-icon">▣</div><h3>موقع إلكتروني</h3><p>حتى الزبون يشوف خدماتك، منتجاتك، موقعك وطرق التواصل بمكان واحد، من الموبايل والكمبيوتر.</p></article>
 <article class="service"><div class="service-icon">✦</div><h3>تصاميم إعلانية</h3><p>منشورات وستوري وعروض ترويجية تخلي منتجك أو خدمتك واضحة وجذابة على منصات التواصل.</p></article>
@@ -399,8 +431,8 @@ body{color:#f4f7f5}
 <section><div class="wrap"><div class="section-title center"><div class="eyebrow">خطوات بسيطة</div><h2>من أول رسالة إلى تسليم مشروعك.</h2></div><div class="process"><article><strong>01</strong><h3>تشرح احتياجك</h3><p>تختار الخدمة وتكتب معلومات بسيطة عن مشروعك.</p></article><article><strong>02</strong><h3>نرتب لك الحل</h3><p>نراجع طلبك ونتفق على النطاق والتفاصيل والمدة.</p></article><article><strong>03</strong><h3>نبدأ التنفيذ</h3><p>نصمم ونشاركك المخرجات للمراجعة حسب الاتفاق.</p></article></div></div></section>
 <section class="request" id="request"><div class="wrap"><div class="request-heading"><div class="eyebrow">خلّينا نبدأ بشي واضح</div><h2>احكيلنا شنو يحتاج مشروعك.</h2><p>اختَر الخدمة الأقرب لاحتياجك، اترك بيانات التواصل، وإحنا نراجع طلبك ونتواصل وياك.</p></div><div class="form-shell"><div class="form-intro"><div class="form-icon">✦</div><div><h3>طلب مشروع جديد</h3><p>كل المعلومات الأساسية بمكان واحد، وبخطوات سهلة.</p></div></div>
 <div class="request-progress" aria-label="خطوات تقديم الطلب"><span class="progress-step current" id="progressOne"><i>1</i> اختيار الخدمة</span><span class="progress-track"></span><span class="progress-step" id="progressTwo"><i>2</i> بيانات التواصل</span></div>
-<form id="leadForm" class="form-grid" action="https://formsubmit.co/ajax/aaurenixa@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="طلب خدمة جديد - AURENIXA"><input type="hidden" name="_url" value="https://aurenixaai.life/"><input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+<form id="leadForm" class="form-grid" action="https://aurenixa-leads.aurenixa.workers.dev/" method="POST">
+<input type="hidden" name="_subject" value="طلب خدمة جديد - AURENIXA"><input type="hidden" name="_url" value="https://aurenixaai.life/"><input type="text" name="website" class="hp" tabindex="-1" autocomplete="off">
 <input type="hidden" name="رابط الصفحة" id="leadPageUrl">
 <input type="hidden" name="مصدر الزيارة" id="leadReferrer">
 <input type="hidden" name="UTM Source" id="leadUtmSource">
@@ -486,18 +518,60 @@ form.addEventListener('submit',async event=>{
  submit.disabled=true;submit.textContent='جارٍ إرسال طلبك...';
  try{
   document.getElementById('leadSubmittedAt').value=new Date().toISOString();
-  const payload=Object.fromEntries(new FormData(form).entries());
-  const response=await fetch('https://formsubmit.co/ajax/aaurenixa@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)});
+  const payload={
+   name:nameInput.value.trim(),
+   phone:phoneInput.value.trim(),
+   email:document.getElementById('email').value.trim(),
+   service:serviceSelect.value,
+   industry:industrySelect.value,
+   details:document.getElementById('details').value.trim(),
+   source:document.getElementById('leadTrafficSource').value||'Website',
+   website:document.querySelector('[name="website"]').value
+  };
+  const response=await fetch('https://aurenixa-leads.aurenixa.workers.dev/',{
+   method:'POST',
+   headers:{'Content-Type':'application/json'},
+   body:JSON.stringify(payload)
+  });
   const result=await response.json();
-  if(String(result.success)!=='true') throw new Error('not_confirmed');
-  form.querySelectorAll('.field,.form-note,#leadSubmit').forEach(el=>el.hidden=true);
-  statusBox.textContent='تم إرسال الطلب، سيتم التواصل معك في أقرب وقت.';
+  if(!response.ok||result.success!==true) throw new Error('not_confirmed');
+  form.querySelectorAll('.field,.form-note,#leadSubmit,#backRequest').forEach(el=>el.hidden=true);
+  statusBox.textContent='وصل طلبك بنجاح إلى فريق AURENIXA. سنتواصل معك عبر رقم الهاتف الذي أدخلته.';
   statusBox.hidden=false;form.reset();
  }catch(error){
-  statusBox.textContent='تعذّر إرسال الطلب حالياً. يرجى المحاولة مرة أخرى بعد قليل.';
+  statusBox.textContent='ما قدرنا نحفظ طلبك حالياً. بياناتك لم تُسجّل؛ حاول مرة ثانية بعد قليل.';
   statusBox.classList.add('error');statusBox.hidden=false;
   submit.disabled=false;submit.textContent='إعادة المحاولة';
  }
 });
+
+function updateBaghdadClock(){
+ const now=new Date();
+ const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Baghdad',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(now);
+ const p=Object.fromEntries(parts.map(x=>[x.type,x.value]));
+ const h=Number(p.hour),m=Number(p.minute),sec=Number(p.second);
+ document.getElementById('clockHour').setAttribute('transform','rotate('+((h%12)*30+m*.5)+' 110 110)');
+ document.getElementById('clockMinute').setAttribute('transform','rotate('+(m*6+sec*.1)+' 110 110)');
+ document.getElementById('clockSecond').setAttribute('transform','rotate('+(sec*6)+' 110 110)');
+ document.getElementById('baghdadTime').textContent=p.hour+':'+p.minute+':'+p.second;
+ document.getElementById('baghdadDate').textContent=new Intl.DateTimeFormat('ar-IQ',{timeZone:'Asia/Baghdad',weekday:'long',year:'numeric',month:'long',day:'numeric'}).format(now);
+}
+updateBaghdadClock();setInterval(updateBaghdadClock,1000);
+async function updateBaghdadWeather(){
+ try{
+  const url='https://api.open-meteo.com/v1/forecast?latitude=33.3152&longitude=44.3661&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,wind_speed_10m&timezone=Asia%2FBaghdad';
+  const response=await fetch(url);if(!response.ok)throw new Error('weather');
+  const data=await response.json(),c=data.current;
+  const labels={0:'سماء صافية',1:'غالباً صافٍ',2:'غائم جزئياً',3:'غائم',45:'ضباب',48:'ضباب متجمد',51:'رذاذ خفيف',53:'رذاذ',55:'رذاذ كثيف',61:'مطر خفيف',63:'مطر',65:'مطر غزير',71:'ثلوج خفيفة',80:'زخات مطر',81:'زخات مطر',82:'زخات قوية',95:'عواصف رعدية'};
+  document.getElementById('weatherTemp').textContent=Math.round(c.temperature_2m)+'°';
+  document.getElementById('weatherCondition').textContent=labels[c.weather_code]||'حالة جوية متغيرة';
+  document.getElementById('weatherWind').textContent=Math.round(c.wind_speed_10m)+' كم/س';
+  document.getElementById('weatherHumidity').textContent=c.relative_humidity_2m+'%';
+  document.getElementById('weatherIcon').textContent=c.weather_code===0?'☀':c.weather_code<=3?'⛅':c.weather_code>=95?'⛈':'☁';
+  document.getElementById('weatherUpdated').textContent='تحديث مباشر · Open-Meteo · '+new Intl.DateTimeFormat('ar-IQ',{timeZone:'Asia/Baghdad',hour:'2-digit',minute:'2-digit'}).format(new Date());
+ }catch(e){document.getElementById('weatherCondition').textContent='تعذّر تحديث الطقس حالياً';}
+}
+updateBaghdadWeather();setInterval(updateBaghdadWeather,15*60*1000);
+
 </script>
 </body></html>
