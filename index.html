@@ -51,6 +51,8 @@ header{position:sticky;top:0;z-index:20;background:#080b13eF;border-bottom:1px s
 @media(max-width:900px){.workgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.workgrid{grid-template-columns:1fr}.workvisual{height:270px}}
 
+
+.form-status{grid-column:1/-1;padding:22px;border:1px solid #6b9f82;border-radius:14px;background:#163126;color:#d8f6e5;text-align:center;font-weight:600}.form-status.error{border-color:#a96a6a;background:#351d24;color:#ffe1e1}.form-status[hidden]{display:none}
 </style></head>
 <body>
 <header><div class="wrap"><nav><a class="brand" href="#home"><span class="logo">A</span>AURENIXA</a><div class="navlinks"><a href="#services">الخدمات</a><a href="#work">أعمالنا</a><a href="#crm">حلول الشركات</a><a href="#process">كيف نعمل</a><a href="#request">اطلب خدمتك</a></div><a class="navbtn" href="#request">ابدأ مشروعك ←</a></nav></div></header>
@@ -80,17 +82,16 @@ header{position:sticky;top:0;z-index:20;background:#080b13eF;border-bottom:1px s
 
 <section class="crm" id="crm"><div class="wrap crmgrid"><div><div class="sectionhead"><div class="eyebrow">للشركات والفرق</div><h2>عملاؤك، فريقك، ومبيعاتك — بصورة أوضح.</h2><p>نساعدك على تجهيز CRM مناسب لطبيعة شركتك حتى لا تضيع الاستفسارات والمتابعات بين الرسائل والجداول.</p></div><div class="crmfeatures"><div class="feature"><b class="tick">✓</b><div><b>قاعدة عملاء منظمة</b><div style="color:var(--muted);font-size:.86rem">سجل موحد للعملاء وبيانات التواصل.</div></div></div><div class="feature"><b class="tick">✓</b><div><b>مسار المبيعات</b><div style="color:var(--muted);font-size:.86rem">متابعة الفرص والعروض ومراحل إتمام الصفقات.</div></div></div><div class="feature"><b class="tick">✓</b><div><b>مهام وتقارير</b><div style="color:var(--muted);font-size:.86rem">تذكيرات للفريق ونظرة أوضح على سير العمل.</div></div></div></div><div class="actions"><a class="btn" href="#request" data-service="نظام CRM وإدارة العملاء">اطلب نظام CRM ↗</a></div></div><div class="dashboard"><div class="dashhead"><b>لوحة إدارة العملاء</b><small>تصور توضيحي</small></div><div class="stats"><div class="stat"><small>عملاء جدد</small><b>+24</b></div><div class="stat"><small>فرص متابعة</small><b>18</b></div><div class="stat"><small>مهام اليوم</small><b>07</b></div></div><div class="bars"><i></i><i style="width:82%"></i><i style="width:69%"></i><i style="width:92%"></i></div></div></div></section>
 
-<section id="process"><div class="wrap"><div class="sectionhead center"><div class="eyebrow">رحلة العمل</div><h2>من الفكرة إلى الإطلاق.</h2><p>خطوات واضحة وتواصل مباشر في كل مرحلة.</p></div><div class="grid steps"><article class="step"><h3>نستمع لاحتياجك</h3><p>ترسل تفاصيل مشروعك ونفهم هدفك وطبيعة نشاطك.</p></article><article class="step"><h3>نحدد الحل والنطاق</h3><p>نقترح المخرجات والمدة والتكلفة قبل بدء التنفيذ.</p></article><article class="step"><h3>نصمم ونسلّم</h3><p>ننّفذ العمل ونعرضه للمراجعة وفق الاتفاق.</p></article></div></div></section>
-
-<section class="request" id="request"><div class="wrap"><div class="formbox"><div class="formhead"><div class="eyebrow">خلّينا نبدأ</div><h2>احكِ لنا عن مشروعك.</h2><p>املأ النموذج وسنراجع طلبك ونتواصل معك.</p></div>
-<form id="leadForm" class="formgrid" action="https://formsubmit.co/aaurenixa@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="طلب خدمة جديد - AURENIXA"><input type="hidden" name="_next" value="https://aurenixaai.life/thanks.html"><input type="hidden" name="_url" value="https://aurenixaai.life/"><input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+<section id="process"><div class="wrap"><div class="sectionhead center"><div class="eyebrow">رحلة العمل</div><h2>من الفكرة إلى الإطلاق.</h2><p>خطوات واضحة وتواصل مباشر في كل مرحلة.</p></div><div class="grid steps"><article class="step"><h3>نستمع لاحتياجك</h3><p>ترسل تفاصيل مشروعك ونفهم هدفك وطبيعة نشاطك.</p></article><article class="step"><h3>نحدد الحل والنطاق</h3><p>نقترح المخرجات والمدة والتكلفة قبل بدء التنفيذ.</p></article><article class="step"><h3>نصمم ونسلّم</h3><p>ننّفذ العمل ونعرضه للمراجعة وفق <form id="leadForm" class="formgrid" action="https://formsubmit.co/ajax/aaurenixa@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="طلب خدمة جديد - AURENIXA"><input type="hidden" name="_url" value="https://aurenixaai.life/"><input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
 <div class="field full"><label for="service">الخدمة المطلوبة *</label><select id="service" name="الخدمة المطلوبة" required><option value="">اختر الخدمة</option><option>تصميم وتطوير موقع إلكتروني</option><option>إعلان إنستغرام</option><option>إعلان فيسبوك</option><option>إعلان تيك توك</option><option>إعلانات على جميع المنصات</option><option>فيديوهات قصيرة ومحتوى</option><option>هوية بصرية وتصميم شعار</option><option>نظام CRM وإدارة العملاء</option><option>أتمتة وحلول ذكاء اصطناعي</option><option>استشارة أو خدمة أخرى</option></select></div>
 <div class="field"><label for="industry">مجال العمل *</label><select id="industry" name="مجال العمل" required><option value="">اختر المجال</option><option>مطعم أو كافيه</option><option>متجر أو تجارة إلكترونية</option><option>شركة أو خدمات مهنية</option><option>عقارات</option><option>تعليم أو تدريب</option><option>صحة وجمال</option><option>صناعة أو تجهيزات</option><option>مجال آخر</option></select></div>
 <div class="field"><label for="name">الاسم الكامل *</label><input id="name" name="اسم العميل" autocomplete="name" maxlength="100" required placeholder="اكتب اسمك"></div>
 <div class="field"><label for="phone">رقم الهاتف *</label><input id="phone" name="رقم الهاتف" type="tel" autocomplete="tel" maxlength="30" required placeholder="+964 …"></div>
 <div class="field"><label for="email">البريد الإلكتروني</label><input id="email" name="email" type="email" autocomplete="email" maxlength="120" placeholder="name@example.com"></div>
 <div class="field full"><label for="details">تفاصيل إضافية</label><textarea id="details" name="تفاصيل الطلب" maxlength="1200" placeholder="شنو تحب نجهز لك؟"></textarea></div>
+<button class="btn submit" id="leadSubmit" type="submit">إرسال الطلب　↗</button><div class="note">لن يظهر رقم هاتف الوكالة ولن يتم تحويلك إلى واتساب. تُستخدم بياناتك للتواصل بخصوص طلبك فقط.</div>
+<div id="leadStatus" class="form-status full" role="status" aria-live="polite" hidden></div></form>صيل الطلب" maxlength="1200" placeholder="شنو تحب نجهز لك؟"></textarea></div>
 <button class="btn submit" type="submit">إرسال الطلب　↗</button><div class="note">لن يظهر رقم هاتف الوكالة ولن يتم تحويلك إلى واتساب. تُستخدم بياناتك للتواصل بخصوص طلبك فقط.</div>
 </form></div></div></section>
 
@@ -98,5 +99,36 @@ header{position:sticky;top:0;z-index:20;background:#080b13eF;border-bottom:1px s
 </main><footer><div class="wrap foot"><span>© 2026 AURENIXA. جميع الحقوق محفوظة.</span><span>صُنع في بغداد ✦</span></div></footer>
 <script>
 document.querySelectorAll('[data-service]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('service').value=a.dataset.service}));
+const leadForm=document.getElementById('leadForm');
+const leadStatus=document.getElementById('leadStatus');
+const leadSubmit=document.getElementById('leadSubmit');
+leadForm.addEventListener('submit',async(event)=>{
+  event.preventDefault();
+  if(!leadForm.reportValidity()) return;
+  leadStatus.hidden=true;
+  leadStatus.classList.remove('error');
+  leadSubmit.disabled=true;
+  leadSubmit.textContent='جارٍ إرسال طلبك...';
+  try{
+    const payload=Object.fromEntries(new FormData(leadForm).entries());
+    const response=await fetch('https://formsubmit.co/ajax/aaurenixa@gmail.com',{
+      method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify(payload)
+    });
+    const result=await response.json();
+    if(String(result.success)!=='true') throw new Error('submission_not_confirmed');
+    leadForm.querySelectorAll('.field,.note,#leadSubmit').forEach(el=>el.hidden=true);
+    leadStatus.textContent='تم إرسال الطلب، سيتم التواصل معك في أقرب وقت.';
+    leadStatus.hidden=false;
+    leadForm.reset();
+  }catch(error){
+    leadStatus.textContent='تعذّر إرسال الطلب حالياً. يرجى المحاولة مرة أخرى بعد قليل.';
+    leadStatus.classList.add('error');
+    leadStatus.hidden=false;
+    leadSubmit.disabled=false;
+    leadSubmit.textContent='إعادة المحاولة';
+  }
+});
 </script>
 </body></html>
