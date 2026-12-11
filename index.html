@@ -132,10 +132,25 @@ footer{border-top:1px solid rgba(0,0,0,.07)}
 @media(max-width:620px){.hero h1{letter-spacing:-1px}.btn,.btn.ghost{border-radius:999px}}
 @media(prefers-reduced-transparency:reduce){header,.glass-panel,.form-shell,.floating,.service,.project{backdrop-filter:none;-webkit-backdrop-filter:none;background:#fff}}
 
+
+.nav-socials{display:flex;align-items:center;gap:10px;flex:none}
+.nav-social{width:39px;height:39px;display:grid;place-items:center;border-radius:50%;color:#424245;background:rgba(255,255,255,.58);border:1px solid rgba(0,0,0,.08);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:transform .2s,background .2s,color .2s}
+.nav-social svg{width:19px;height:19px}
+.nav-social:hover{transform:translateY(-2px);background:#fff;color:#0071e3}
+@media(max-width:620px){.nav-socials{margin-right:auto;gap:7px}.nav-social{width:34px;height:34px}.nav-social svg{width:17px;height:17px}.navcta{font-size:.68rem;padding:7px 10px}}
+
 </style>
 </head>
 <body>
-<header><div class="wrap"><nav><a class="brand" href="#home"><span class="brandmark"><img src="/favicon.svg" alt="شعار AURENIXA"></span>AURENIXA</a><div class="links"><a href="#services">الخدمات</a><a href="#portfolio">معرض النماذج</a><a href="#crm">أنظمة الشركات</a><a href="#request">اطلب مشروعك</a></div><a class="navcta" href="#request">ابدأ الآن ↗</a></nav></div></header>
+<header><div class="wrap"><nav><a class="brand" href="#home"><span class="brandmark"><img src="/favicon.svg" alt="شعار AURENIXA"></span>AURENIXA</a><div class="links"><a href="#services">الخدمات</a><a href="#portfolio">معرض النماذج</a><a href="#crm">أنظمة الشركات</a><a href="#request">اطلب مشروعك</a></div><div class="nav-socials" aria-label="حسابات AURENIXA على منصات التواصل">
+<a class="nav-social" href="https://www.instagram.com/aaurenixa/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.8" r="1.15" fill="currentColor"/></svg>
+</a>
+<a class="nav-social" href="https://www.tiktok.com/@aurenixaiq" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.1a4.1 4.1 0 1 1-3.5-4.05" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M14 3c.4 2.7 2 4.3 4.8 4.7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+</a>
+<a class="navcta" href="#request">ابدأ الآن ↗</a>
+</div></nav></div></header>
 <main>
 <section class="hero" id="home"><div class="wrap hero-grid"><div class="hero-copy"><div class="eyebrow">استوديو رقمي · بغداد، العراق</div><h1>خلّي مشروعك<br><span class="gradient">يبين بأفضل صورة.</span></h1><p>نساعد المطاعم والكافيهات والشركات على جذب عملاء أكثر بحضور رقمي مرتب: موقع يعرّف الناس بخدماتك، إعلانات توقف التمرير، فيديوهات قصيرة تعرض منتجاتك، ونظام ينظّم عملاءك.</p><div class="hero-actions"><a class="btn" href="#request">صمّم مشروعك الآن　↗</a><a class="btn ghost" href="#portfolio">شاهد نماذج التصميم</a></div><div class="hero-points"><span>مواقع إلكترونية</span><span>إعلانات وفيديوهات</span><span>CRM وأتمتة</span></div></div><div class="hero-art" aria-hidden="true"><div class="orbit"></div><div class="orbit two"></div><div class="halo"></div><div class="floating float-a"><b>IDEA → IMPACT</b><small>من الفكرة إلى الظهور</small></div><div class="floating float-b"><b>YOUR DIGITAL STUDIO</b><small>Design · Content · Systems</small></div></div></div></section>
 <section id="services"><div class="wrap"><div class="section-title"><div class="eyebrow">شلون نكدر نساعدك؟</div><h2>اختَر الشي اللي يحتاجه مشروعك.</h2><p>كل خدمة إلها هدف واضح. وإذا محتار، اشرح لنا مشروعك ونساعدك تحدد البداية المناسبة.</p></div><div class="services">
