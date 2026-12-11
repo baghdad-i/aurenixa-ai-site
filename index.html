@@ -25,6 +25,43 @@ section{padding:100px 0}.section-head{display:flex;align-items:end;justify-conte
 .reveal{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr .8fr;gap:15px}.art-stage{height:380px}.orb{width:220px;height:220px}.ring{width:340px}.services{grid-template-columns:repeat(2,1fr)}.service:nth-child(2){border-left:0}.service:nth-child(-n+2){border-bottom:1px solid var(--line)}.about-grid{gap:30px}}
 @media(max-width:640px){.wrap{width:calc(100% - 32px)}nav{height:auto;min-height:68px;flex-wrap:wrap;padding:10px 0}.brand{font-size:.98rem}.brand-logo{width:34px;height:34px}.header-socials{gap:6px}.header-socials a{width:30px;height:30px}.navlinks{order:3;width:100%;overflow:auto;white-space:nowrap;gap:20px;padding:4px 0 7px;font-size:.7rem}.nav-cta{font-size:.68rem;padding:8px 12px}.hero{min-height:auto}.hero-grid{grid-template-columns:1fr;padding:54px 0 25px;gap:0}.hero h1{font-size:2.8rem;letter-spacing:-1px}.hero-copy>p{font-size:.84rem}.actions{display:grid;grid-template-columns:1fr}.btn{min-height:49px}.hero-meta{gap:12px;flex-wrap:wrap;font-size:.66rem;margin-top:22px}.art-stage{height:290px}.orb{width:175px;height:175px}.ring{width:280px;height:105px}.ring.r2{width:290px;height:130px}.art-label{bottom:4%;font-size:.64rem}.art-index{top:4%}section{padding:68px 0}.section-head{display:block;margin-bottom:25px}.section-head h2{font-size:2rem}.section-head p{margin-top:12px}.services{grid-template-columns:1fr 1fr}.service{padding:18px 13px;min-height:190px}.service:nth-child(2){border-left:0}.service:nth-child(odd){border-left:1px solid var(--line)}.service:nth-child(even){border-left:0}.service:nth-child(-n+2){border-bottom:1px solid var(--line)}.service h3{font-size:.83rem}.service p{font-size:.68rem}.work-grid{grid-template-columns:1fr;gap:15px}.work-visual{height:245px}.work-info{padding:16px}.mock-cafe b{font-size:1.6rem}.mock-cafe .cup{font-size:5rem}.fashion-shape{width:110px;height:180px}.fashion-copy b{font-size:1.9rem}.motion-tile{width:86px;height:145px}.motion-tile b{font-size:.9rem}.about-grid{grid-template-columns:1fr;gap:25px}.about-art{min-height:260px}.about-mark{font-size:3.7rem}.about-copy h2{font-size:2.1rem}.about-points{gap:7px}.about-points span{font-size:.67rem;padding:9px}.time-grid{grid-template-columns:1fr}.time-card{padding:17px;gap:17px}.clock{width:115px;height:115px}.weather-temp{font-size:2.5rem}.process-grid{grid-template-columns:1fr;gap:8px}.process-card{padding:17px 0}.form-grid{grid-template-columns:1fr;gap:13px}.field.full,.form-submit,.form-note{grid-column:1}.form-box{padding:20px 16px}.form-intro{display:block}.form-intro span{display:block;margin-top:5px}.request-head h2{font-size:2.1rem}.contact-row{align-items:flex-start}.contact-row h2{font-size:1.4rem}.foot{font-size:.65rem}}
+
+/* Mobile layout repair: prevent horizontal overflow and make the lead form comfortable on phones */
+html,body{width:100%;max-width:100%;overflow-x:clip}
+img,svg,video,iframe{max-width:100%}
+@media(max-width:640px){
+  .wrap{width:min(100% - 28px,520px)}
+  header,header nav{width:100%;max-width:100%}
+  nav{display:grid;grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"brand socials cta" "links links links";align-items:center;column-gap:9px;row-gap:7px;min-width:0;padding:10px 0}
+  .brand{grid-area:brand;min-width:0;gap:7px;letter-spacing:1.2px;font-size:.88rem;white-space:nowrap}
+  .brand-logo{width:30px;height:30px;flex:none}
+  .header-socials{grid-area:socials;gap:5px}
+  .header-socials a{width:29px;height:29px;flex:none}
+  .header-socials svg{width:14px;height:14px}
+  .nav-cta{grid-area:cta;white-space:nowrap;padding:7px 9px;font-size:.62rem}
+  .navlinks{grid-area:links;order:initial;width:100%;min-width:0;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;white-space:nowrap;gap:18px;padding:4px 2px 8px;scrollbar-width:none}
+  .navlinks::-webkit-scrollbar{display:none}
+  .request{overflow:hidden}
+  .request .wrap{width:calc(100% - 24px);min-width:0}
+  .request-head{padding-inline:4px;margin-bottom:22px}
+  .request-head h2{font-size:clamp(1.65rem,7vw,2.1rem);overflow-wrap:anywhere}
+  .request-head p{font-size:.78rem}
+  .form-box{width:100%;max-width:100%;min-width:0;padding:20px 14px;border-radius:8px}
+  .form-intro{display:flex;align-items:flex-start;flex-direction:column;gap:4px;margin-bottom:18px}
+  .form-intro b{font-size:1rem}
+  .form-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;width:100%;min-width:0}
+  .field,.field.full{grid-column:1;min-width:0;width:100%}
+  .field label{font-size:.78rem;line-height:1.6}
+  .field input,.field select,.field textarea{width:100%;max-width:100%;min-width:0;min-height:52px;padding:12px;font-size:16px;border-radius:7px;text-align:right}
+  .field textarea{min-height:118px}
+  .form-submit,.form-note,.form-status{grid-column:1;width:100%;max-width:100%;min-width:0}
+  .form-submit{min-height:54px;border-radius:7px;font-size:.9rem}
+  .form-note,.form-status{font-size:.72rem;line-height:1.8}
+}
+@media(max-width:360px){
+  nav{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand cta" "socials socials" "links links"}
+  .header-socials{justify-self:start}
+}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
