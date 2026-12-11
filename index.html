@@ -53,6 +53,36 @@ header{position:sticky;top:0;z-index:20;background:#080b13eF;border-bottom:1px s
 
 
 .form-status{grid-column:1/-1;padding:22px;border:1px solid #6b9f82;border-radius:14px;background:#163126;color:#d8f6e5;text-align:center;font-weight:600}.form-status.error{border-color:#a96a6a;background:#351d24;color:#ffe1e1}.form-status[hidden]{display:none}
+
+/* Refined glassmorphism layer */
+:root{--glass:rgba(20,29,46,.52);--glass-strong:rgba(17,26,43,.76);--glass-line:rgba(226,213,185,.20);--glass-blur:18px}
+body{background:radial-gradient(ellipse at 82% 8%,rgba(124,92,190,.18),transparent 32%),radial-gradient(ellipse at 12% 44%,rgba(65,153,166,.12),transparent 34%),linear-gradient(145deg,#070b13 0%,#0b1220 48%,#080d17 100%);background-attachment:fixed}
+header{background:rgba(7,11,19,.58);border-bottom:1px solid rgba(255,255,255,.10);backdrop-filter:blur(24px) saturate(155%);-webkit-backdrop-filter:blur(24px) saturate(155%)}
+.brand{letter-spacing:2.4px}.logo{border:1px solid #fff5;box-shadow:0 6px 28px #d6b36b25,inset 0 1px 0 #fff9}
+.navlinks a{transition:color .2s ease,opacity .2s ease}.navlinks a:hover{color:#f3d89e}
+.navbtn{background:rgba(229,194,125,.07);backdrop-filter:blur(12px);transition:.2s}.navbtn:hover{background:rgba(229,194,125,.16)}
+.hero{background:radial-gradient(ellipse at 76% 34%,rgba(111,83,171,.32),transparent 38%),radial-gradient(ellipse at 18% 72%,rgba(42,132,147,.20),transparent 40%),linear-gradient(135deg,rgba(8,13,24,.92),rgba(14,24,42,.88))}
+.hero:before{opacity:.55}.hero p{color:#c3ccda}
+.btn{box-shadow:0 8px 26px rgba(205,166,99,.13)}.btn.secondary{background:rgba(255,255,255,.055);border-color:rgba(255,255,255,.23);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.card,.workcard,.formbox,.dashboard,.feature,.glass,.floatcard{background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.035));border:1px solid var(--glass-line);backdrop-filter:blur(var(--glass-blur)) saturate(145%);-webkit-backdrop-filter:blur(var(--glass-blur)) saturate(145%);box-shadow:0 18px 55px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.10)}
+.card:hover,.workcard:hover{background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.055));border-color:rgba(229,194,125,.48)}
+.showcase{background:linear-gradient(180deg,rgba(17,25,41,.48),rgba(7,11,19,.40))}
+.workmeta{background:rgba(10,17,29,.48);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.crm{background:radial-gradient(ellipse at 10% 45%,rgba(35,91,91,.18),transparent 42%),rgba(10,17,28,.32)}
+.crm .feature{background:rgba(255,255,255,.055)}
+.crm .dashboard{background:linear-gradient(145deg,rgba(32,56,66,.72),rgba(13,24,38,.68))}
+.formbox{background:linear-gradient(145deg,rgba(28,42,64,.70),rgba(12,19,32,.68));border-color:rgba(229,194,125,.32)}
+.field input,.field select,.field textarea{background:rgba(5,12,23,.52);border-color:rgba(190,205,222,.27);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.field input:focus,.field select:focus,.field textarea:focus{background:rgba(12,22,36,.78)}
+.contact{background:rgba(17,28,44,.48);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+.socials a{background:rgba(255,255,255,.045);backdrop-filter:blur(12px);transition:.2s}.socials a:hover{background:rgba(229,194,125,.10)}
+footer{background:rgba(5,9,16,.48)}
+.sectionhead h2{letter-spacing:-.7px}.sectionhead p{line-height:2}
+.workvisual{isolation:isolate}.worktag{backdrop-filter:blur(8px)}
+.form-status{background:rgba(22,49,38,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+@media(max-width:620px){header{background:rgba(7,11,19,.82)}.navlinks{scrollbar-width:none}.navlinks::-webkit-scrollbar{display:none}.hero-inner{gap:12px}.card{padding:21px}.workmeta{padding:17px}}
+@media(prefers-reduced-transparency:reduce){.card,.workcard,.formbox,.dashboard,.feature,.contact,header{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(15,23,37,.96)}}
+
 </style></head>
 <body>
 <header><div class="wrap"><nav><a class="brand" href="#home"><span class="logo">A</span>AURENIXA</a><div class="navlinks"><a href="#services">الخدمات</a><a href="#work">أعمالنا</a><a href="#crm">حلول الشركات</a><a href="#process">كيف نعمل</a><a href="#request">اطلب خدمتك</a></div><a class="navbtn" href="#request">ابدأ مشروعك ←</a></nav></div></header>
