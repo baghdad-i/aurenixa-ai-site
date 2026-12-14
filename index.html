@@ -28,7 +28,8 @@
  ],
  "knowsAbout":["تصميم المواقع الإلكترونية","التسويق الرقمي","الهوية البصرية","صناعة المحتوى","الفيديوهات القصيرة","إدارة علاقات العملاء CRM","الأتمتة"]
 }
-
+</script>
+<script>
 /* Pointer-driven depth for desktop; touch devices keep a stable, lightweight layout */
 if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches && window.matchMedia('(hover:hover) and (pointer:fine)').matches){
  document.querySelectorAll('[data-tilt]').forEach(card=>{
@@ -124,6 +125,46 @@ img,svg,video,iframe{max-width:100%}
   #leadForm [hidden]{display:none!important}
   .form-intro{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
 }
+
+
+/* Cinematic portfolio direction inspired by the supplied reference video */
+.immersive-showcase{padding:118px 0 130px;background:#080d0b}
+.immersive-showcase .section-head{margin-bottom:56px}
+.immersive-showcase .section-head h2{font-size:clamp(2.5rem,5vw,4.7rem);letter-spacing:-1.5px}
+.experience-stack{gap:38px}
+.experience-card{min-height:510px;grid-template-columns:.72fr 1.28fr;gap:42px;padding:clamp(24px,4vw,58px);border-radius:3px;background:linear-gradient(115deg,#18251f 0%,#101714 72%);box-shadow:0 24px 80px #0003}
+.exp-screen{height:390px;box-shadow:0 38px 90px #0009;transform:translateZ(55px) rotateY(-3deg) rotateX(1deg)}
+.exp-copy h3{font-size:clamp(2.2rem,4vw,3.8rem);letter-spacing:-1px}
+.exp-copy p{font-size:.88rem;line-height:2}
+.cafe-hero{height:362px}
+.stay-image{height:305px}
+.shop-body{min-height:315px}
+.exp-film{background:linear-gradient(120deg,#171b26,#080b12 70%)}
+.film-screen{height:390px;background:#090e18;color:#f5f1e8;position:relative;overflow:hidden}
+.film-screen:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,#080d18 0%,#172b43 48%,#101521 100%)}
+.film-screen:after{content:"";position:absolute;width:72%;height:145%;right:-8%;top:-22%;background:linear-gradient(135deg,#d9e8e8aa,#496a7c 28%,#152a3a 58%,#070b13);clip-path:polygon(35% 0,100% 0,100% 100%,0 100%);transform:skewX(-12deg);opacity:.8}
+.film-nav{height:39px;position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:0 19px;border-bottom:1px solid #ffffff24;font:700 9px Manrope;letter-spacing:2px}
+.film-copy{position:relative;z-index:3;padding:42px 32px;width:75%}
+.film-copy small{font:700 8px Manrope;letter-spacing:3px;color:#d4f36a}
+.film-copy strong{display:block;font:800 clamp(2.3rem,5vw,4.7rem)/.95 Manrope;letter-spacing:-3px;margin:17px 0;text-transform:uppercase}
+.film-copy strong i{font-style:normal;color:#d4f36a}
+.film-copy span{font-size:9px;letter-spacing:2px;color:#c2cbd4}
+.film-play{position:absolute;z-index:4;right:23%;top:47%;width:58px;height:58px;border:1px solid #ffffffaa;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:19px;backdrop-filter:blur(8px);box-shadow:0 0 0 12px #ffffff12}
+.film-foot{position:absolute;z-index:4;bottom:18px;left:22px;font:700 8px Manrope;letter-spacing:2px;color:#d4f36a}
+.exp-product{background:linear-gradient(115deg,#29251e,#15130f)}
+.product-screen{height:390px;background:#eeeae1;color:#171914;position:relative;overflow:hidden}
+.product-screen .shop-nav{height:43px;border-bottom:1px solid #c9c4b8;padding:0 22px}
+.product-hero{height:347px;position:relative;padding:34px 30px;background:linear-gradient(115deg,#f3f0e9 0%,#e6e1d6 58%,#c9c2b5 100%);overflow:hidden}
+.product-hero:after{content:"";position:absolute;width:245px;height:245px;border-radius:50%;right:12%;top:50px;background:radial-gradient(circle at 35% 30%,#fff,#b6a58e 45%,#655b50 75%,#25231f);box-shadow:28px 30px 60px #322b223f;animation:productFloat 7s ease-in-out infinite}
+.product-hero:before{content:"";position:absolute;width:150px;height:38px;border-radius:50%;right:24%;bottom:36px;background:#40372b44;filter:blur(15px)}
+.product-hero small{font:700 8px Manrope;letter-spacing:3px;color:#6b6b5c}
+.product-hero strong{display:block;position:relative;z-index:2;font:800 clamp(2.2rem,4vw,4.1rem)/.92 Manrope;letter-spacing:-3px;margin:18px 0}
+.product-hero strong i{font-family:Georgia,serif;font-weight:400}
+.product-hero span{font-size:9px;color:#55584e}
+.product-hero em{display:block;position:relative;z-index:2;margin-top:22px;font:700 8px Manrope;letter-spacing:1px;font-style:normal;border-bottom:1px solid #222;width:max-content;padding-bottom:7px}
+@keyframes productFloat{50%{transform:translateY(-12px) rotate(5deg)}}
+@media(max-width:850px){.experience-card{grid-template-columns:1fr;gap:25px;min-height:0;padding:25px}.exp-copy{order:0}.exp-screen{order:1;height:320px;transform:none}.cafe-hero{height:292px}.stay-image{height:235px}.film-screen,.product-screen{height:320px}.product-hero{height:277px}.product-hero:after{width:175px;height:175px;right:5%;top:75px}.film-copy{padding:35px 22px}.film-copy strong{font-size:2.6rem}}
+@media(max-width:520px){.immersive-showcase{padding:78px 0}.experience-card{padding:19px}.exp-screen{height:270px}.cafe-hero{height:242px;padding:25px}.coffee-cup{width:120px;height:110px;right:12%;top:30%}.cafe-word{font-size:2.8rem}.stay-image{height:195px}.film-screen,.product-screen{height:270px}.product-hero{height:227px;padding:25px 18px}.product-hero:after{width:130px;height:130px;right:2%;top:70px}.product-hero strong{font-size:2.35rem}.film-copy{padding:28px 18px}.film-copy strong{font-size:2.2rem}.film-play{right:16%;width:46px;height:46px}}
 
 /* Immersive 3D website showcases */
 .immersive-showcase{background:#0b1511;position:relative;overflow:hidden}
@@ -282,6 +323,16 @@ img,svg,video,iframe{max-width:100%}
         <div class="exp-orbit"></div>
       </article>
     </div>
+      <article class="experience-card exp-film reveal" data-tilt>
+        <div class="exp-copy"><span class="exp-tag">04 / FILM & CREATIVE</span><h3>خلي علامتك<br>تنشاف وتنحس.</h3><p>صفحات سينمائية لصنّاع المحتوى والإنتاج المرئي، تجمع الفيديو بالحركة والعناوين الجريئة حتى تخلي الزائر يعيش أجواء العلامة.</p><a href="#request" class="exp-link">اصنع تجربة علامتك <b>↗</b></a></div>
+        <div class="exp-screen film-screen" aria-label="تصور واجهة موقع إنتاج سينمائي"><div class="film-nav"><b>REV / STUDIO</b><span>WORK&nbsp;&nbsp; ABOUT&nbsp;&nbsp; CONTACT</span></div><div class="film-copy"><small>VISUAL STORIES · BAGHDAD</small><strong>MAKE IT<br><i>FEEL.</i></strong><span>PRODUCTION · DIRECTION · MOTION</span></div><div class="film-play">▶</div><div class="film-foot">SELECTED WORK — 2026</div></div>
+        <div class="exp-orbit"></div>
+      </article>
+      <article class="experience-card exp-product reveal" data-tilt>
+        <div class="exp-copy"><span class="exp-tag">05 / PRODUCT & COMMERCE</span><h3>خلي المنتج<br>يحچي عن نفسه.</h3><p>واجهات منتجات جريئة، صور كبيرة، خطوط واضحة ومساحات مدروسة تركز انتباه الزبون على الشيء الأهم: منتجك.</p><a href="#request" class="exp-link">ابنِ واجهة متجرك <b>↗</b></a></div>
+        <div class="exp-screen product-screen" aria-label="تصور واجهة متجر منتجات"><div class="shop-nav"><b>FORM / OBJECTS</b><small>COLLECTION&nbsp;&nbsp; ABOUT&nbsp;&nbsp; JOURNAL</small><b>BAG (01)</b></div><div class="product-hero"><small>DESIGNED TO STAY</small><strong>LESS,<br><i>but better.</i></strong><span>Objects with purpose. Details with meaning.</span><em>DISCOVER THE OBJECT ↗</em></div></div>
+        <div class="exp-orbit"></div>
+      </article>
   </div>
 </section>
 <section id="about"><div class="wrap about-grid"><div class="about-art reveal"><div class="about-mark">AX.</div></div><div class="about-copy reveal"><div class="eyebrow">03 / فلسفتنا</div><h2>نؤمن أن التفاصيل الصغيرة تصنع فرقاً كبيراً.</h2><p>AURENIXA استوديو إبداع رقمي من بغداد. نحب الشغل الواضح، والتصميم اللي عنده سبب، والتقنية اللي تحل مشكلة حقيقية. نسمع فكرتك، نفهم جمهورك، ونبني تجربة تناسب مشروعك — مو قالب مكرر.</p><div class="about-points"><span>✳ تفكير إبداعي</span><span>↗ تصميم متجاوب</span><span>⌁ حلول عملية</span><span>◉ اهتمام بالتفاصيل</span></div></div></div></section>
