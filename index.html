@@ -891,10 +891,10 @@ footer{background:rgba(0,0,0,.2);backdrop-filter:blur(18px)}
  function update(){
   raf=0;const r=track.getBoundingClientRect(),total=Math.max(1,track.offsetHeight-window.innerHeight),p=Math.max(0,Math.min(1,-r.top/total));
   const step=Math.min(3,Math.floor(p*3)+1),local=p*3-(step-1);
-  root.style.setProperty('--lab-progress',String(p));root.dataset.step=String(step);
+  root.style.setProperty('--lab-progress',String(local));root.dataset.step=String(step);
   if(step!==last){last=step;const c=chapters[step-1];kicker.textContent=c.k;title.innerHTML=c.t;text.textContent=c.p;counter.textContent='0'+step+' — 03'}
   progress.style.width=(p*100)+'%';
-  const can=document.getElementById('labCan');if(can)can.style.setProperty('--can-open',String(Math.max(0,Math.min(1,(local-.2)*2.8))));
+  const can=document.getElementById('labCan'),open=Math.max(0,Math.min(1,(local-.2)*2.8));if(can){const tab=can.querySelector('.can-tab'),hole=can.querySelector('.can-opening');if(tab)tab.style.transform='rotate('+(-18+66*open)+'deg) translateY('+(-9*open)+'px)';if(hole)hole.style.opacity=String(open)}
  }
  function onScroll(){if(!raf){raf=requestAnimationFrame(update)}}
  if(reduce){root.dataset.step='1';return}
