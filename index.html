@@ -817,75 +817,77 @@ body{font-size:15px;line-height:1.78}
 }
 
 
-/* AURENIXA responsive scroll-story repair */
-.lab-copy{max-width:500px}
-.lab-copy h2{font-size:clamp(2.7rem,5.1vw,5.25rem);line-height:1.13;letter-spacing:-.045em;max-width:10.5ch;text-wrap:balance}
-.lab-copy p{font-size:clamp(.88rem,1.05vw,1.05rem);line-height:1.85;max-width:390px}
-@media(max-width:850px){
- .lab-copy h2{font-size:clamp(2.2rem,6.2vw,3.8rem);max-width:14ch;line-height:1.18}
- .lab-copy p{font-size:.84rem;max-width:520px}
-}
-@media(max-width:640px){
- /* Do not pin a 300vh animation on iPhone: show every project scene in normal document flow. */
- .scroll-lab{overflow:visible}
- .scroll-lab-track{height:auto!important;min-height:0}
- .scroll-lab-sticky{position:relative!important;top:auto;height:auto!important;min-height:0!important;overflow:visible;display:flex;flex-direction:column;align-items:stretch;gap:14px;padding:62px 16px 38px}
- .lab-topline,.lab-footer{left:16px;right:16px}
- .lab-topline{top:18px}
- .lab-footer{position:relative;inset:auto;margin-top:8px}
- .lab-copy{order:0;max-width:100%;padding:0!important;align-self:stretch}
- .lab-kicker{font-size:.58rem;margin-bottom:12px}
- .lab-copy h2{font-size:clamp(1.9rem,8vw,2.55rem)!important;line-height:1.28;letter-spacing:-.035em;margin:0 0 10px;max-width:14ch}
- .lab-copy p{font-size:.76rem;line-height:1.85;margin:0;max-width:100%}
- .lab-progress{margin:12px 0 5px;width:100%}
- .lab-hint{font-size:.61rem}
- .lab-stage{order:1;display:grid;grid-template-columns:1fr;height:auto!important;min-height:0!important;gap:14px;perspective:none;align-self:stretch}
- .lab-scene,.lab-scene-laptop,.lab-scene-can,.lab-scene-reel{
-   position:relative!important;inset:auto!important;display:block;grid-column:1;grid-row:auto;
-   width:100%;height:235px;min-height:0;margin:0;opacity:1!important;visibility:visible!important;
-   pointer-events:auto;transform:none!important;transition:none!important;overflow:hidden;
- }
- .lab-scene-laptop{height:220px}
- .laptop-window{width:94%;transform:none!important}
- .laptop-base{bottom:13%}
- .lab-scene-can{display:grid;place-items:center}
- .can-body{height:190px;width:105px;transform:rotate(7deg)!important}
- .lab-scene-reel{display:grid;grid-template-columns:1fr .85fr;align-items:center;gap:8px;padding:8px}
- .reel-phone{height:205px;min-height:0;max-height:205px}
- .reel-side{min-width:0}
- .reel-side strong{font-size:1.55rem;line-height:1.2;margin:10px 0}
- .reel-side p{font-size:.68rem;line-height:1.7}
- .reel-copy{top:13%;left:8%}
- .reel-copy strong{font-size:1.45rem;margin:12px 0}
- .lab-scene-can .can-tab{transform:rotate(48deg) translateY(-9px)}
- .lab-scene-can .can-opening{opacity:1}
- .lab-orbit{max-width:85%}
- .lab-scene-laptop .laptop-screen{border-width:5px;border-bottom-width:8px;border-radius:10px}
- .screen-content strong{font-size:1.8rem}
- .screen-art{width:34%;height:72%;top:14%}
-}
-@media(max-width:380px){
- .scroll-lab-sticky{padding-inline:13px}
- .lab-copy h2{font-size:1.85rem!important}
- .lab-scene,.lab-scene-laptop,.lab-scene-can,.lab-scene-reel{height:210px}
- .lab-scene-laptop{height:195px}
- .reel-phone{height:185px;max-height:185px}
-}
 
-
-/* Final iPhone safeguard: bypass the sticky cinematic panel on touch-sized screens */
-@media screen and (max-width: 700px), screen and (hover: none) and (pointer: coarse) {
-  #motion-lab,
-  #motion-lab .scroll-lab-track,
-  #motion-lab .scroll-lab-sticky {display:none!important;height:0!important;min-height:0!important;max-height:0!important;overflow:hidden!important}
-  #motion-lab + .ticker {display:block!important;position:relative!important;clear:both}
-  #services,#work,#digital-experiences,#about,#request,.contact,footer {display:block!important;visibility:visible!important;opacity:1!important}
-  .reveal,.reveal:not(.visible),.reveal.visible {
-    opacity:1!important;visibility:visible!important;transform:none!important;filter:none!important;
-    transition:none!important;animation:none!important
+/* Mobile art direction: compact hero + restore the interactive scroll story */
+@media(max-width:700px){
+  .hero{min-height:0!important}
+  .hero-grid{min-height:0!important;padding:42px 0 26px!important;gap:0!important}
+  .hero-copy{padding:10px 0!important;max-width:100%}
+  .hero .kicker{font-size:.58rem;letter-spacing:1.6px}
+  .hero h1{font-size:clamp(2rem,8.1vw,2.75rem)!important;line-height:1.22!important;letter-spacing:-.8px!important;margin:13px 0 11px!important}
+  .hero-copy>p{font-size:.75rem!important;line-height:1.8!important;max-width:100%}
+  .hero .actions{display:grid!important;grid-template-columns:1fr 1fr!important;gap:9px!important;margin-top:17px!important}
+  .hero .btn{min-height:45px!important;padding:10px 9px!important;font-size:.75rem!important}
+  .hero-meta{margin-top:15px!important;gap:8px 13px!important;font-size:.58rem!important}
+  .hero-scene{height:205px!important;margin:4px 0 0!important;overflow:hidden!important}
+  .scene-core{width:125px!important;height:125px!important}
+  .scene-halo{width:210px!important;height:210px!important}
+  .ring-a,.ring-b{width:225px!important}
+  .ring-c{width:175px!important;height:175px!important}
+  .floating-preview{padding:8px 9px!important;gap:4px!important}
+  .preview-web{width:112px!important;left:0!important;top:8%!important}
+  .preview-ad{width:105px!important;right:0!important;bottom:7%!important}
+  .preview-social{width:82px!important;right:2%!important;top:2%!important}
+  .floating-preview b{font-size:.78rem!important}
+  .floating-preview small,.floating-preview span{font-size:.36rem!important}
+  .hero .art-label{bottom:0!important;font-size:.55rem!important}
+  .scroll-lab{overflow:visible!important}
+  .scroll-lab-track{height:285vh!important;min-height:0!important;position:relative}
+  .scroll-lab-sticky{
+    position:sticky!important;top:0!important;
+    display:grid!important;grid-template-columns:1fr!important;grid-template-rows:auto 1fr!important;
+    height:100vh!important;height:100svh!important;min-height:0!important;
+    padding:58px 15px 38px!important;gap:8px!important;overflow:hidden!important
   }
-  .work-card[hidden] {display:none!important}
-  body,main {height:auto!important;min-height:0!important;overflow:visible!important}
+  .lab-topline{top:17px!important;left:15px!important;right:15px!important;font-size:.48rem!important;letter-spacing:1px!important}
+  .lab-footer{bottom:12px!important;left:15px!important;right:15px!important;font-size:.46rem!important;letter-spacing:.7px!important}
+  .lab-copy{align-self:start!important;max-width:100%!important;padding:0!important;margin:0!important}
+  .lab-kicker{font-size:.53rem!important;letter-spacing:1.4px!important;margin-bottom:8px!important}
+  .lab-copy h2{font-size:clamp(1.65rem,7vw,2.15rem)!important;line-height:1.2!important;letter-spacing:-.04em!important;margin:0 0 7px!important;max-width:15ch!important}
+  .lab-copy p{font-size:.68rem!important;line-height:1.65!important;margin:0!important;max-width:100%!important}
+  .lab-progress{width:100%!important;margin:9px 0 4px!important}
+  .lab-hint{font-size:.55rem!important}
+  .lab-stage{height:39vh!important;min-height:235px!important;max-height:350px!important;align-self:center!important;width:100%!important;position:relative!important;display:grid!important;place-items:center!important;perspective:900px!important;overflow:visible!important}
+  .lab-scene,.lab-scene-laptop,.lab-scene-can,.lab-scene-reel{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;
+    display:grid!important;place-items:center!important;margin:0!important;
+    opacity:0!important;visibility:hidden!important;pointer-events:none!important;
+    transform:translateY(22px) scale(.94)!important;transition:opacity .35s ease,transform .45s ease,visibility .35s!important;overflow:visible!important
+  }
+  .lab-scene-laptop{opacity:1!important;visibility:visible!important;transform:none!important}
+  .scroll-lab[data-step="2"] .lab-scene-laptop,.scroll-lab[data-step="3"] .lab-scene-can{opacity:0!important;visibility:hidden!important;transform:translateY(-20px) scale(.94)!important}
+  .scroll-lab[data-step="2"] .lab-scene-can,.scroll-lab[data-step="3"] .lab-scene-reel{opacity:1!important;visibility:visible!important;transform:none!important}
+  .laptop-window{width:94%!important;max-width:440px!important;transform:none!important}
+  .laptop-screen{border-width:5px!important;border-bottom-width:8px!important;border-radius:11px!important}
+  .laptop-base{height:11px!important;bottom:14%!important}
+  .can-body{width:clamp(105px,31vw,145px)!important;height:clamp(205px,31vh,275px)!important;transform:rotate(7deg)!important}
+  .can-caption{font-size:.52rem!important;bottom:1%!important}
+  .reel-phone{height:34vh!important;max-height:275px!important;min-height:205px!important;border-width:5px!important;border-radius:20px!important}
+  .lab-scene-reel{grid-template-columns:1fr .85fr!important;gap:7px!important;padding:0 3%!important}
+  .reel-side strong{font-size:clamp(1.35rem,5vw,1.8rem)!important;line-height:1.2!important;margin:8px 0!important}
+  .reel-side p{font-size:.62rem!important;line-height:1.6!important}
+  .reel-side span{font-size:.52rem!important}
+  .reel-copy strong{font-size:1.35rem!important;margin:12px 0!important}
+  .ticker{position:relative!important;clear:both}
+}
+@media(max-width:390px){
+  .hero-grid{padding-top:34px!important;padding-bottom:20px!important}
+  .hero h1{font-size:2rem!important}
+  .hero-scene{height:185px!important}
+  .hero .actions{grid-template-columns:1fr!important}
+  .scroll-lab-sticky{padding-inline:12px!important}
+  .lab-stage{height:36vh!important;min-height:215px!important}
+  .lab-copy h2{font-size:1.62rem!important}
 }
 
 </style>
@@ -1026,7 +1028,6 @@ body{font-size:15px;line-height:1.78}
 (function(){
  const root=document.querySelector('.scroll-lab'),track=document.getElementById('scrollLabTrack');
  if(!root||!track)return;
- if(window.matchMedia('(max-width: 640px)').matches){root.dataset.step='1';return;}
  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
  const title=document.getElementById('labTitle'),text=document.getElementById('labText'),kicker=document.getElementById('labKicker'),counter=document.getElementById('labCounter'),progress=document.getElementById('labProgress');
  const chapters=[
