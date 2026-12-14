@@ -1010,6 +1010,7 @@ body{font-size:15px;line-height:1.78}
 (function(){
  const root=document.querySelector('.scroll-lab'),track=document.getElementById('scrollLabTrack');
  if(!root||!track)return;
+ if(window.matchMedia('(max-width: 640px)').matches){root.dataset.step='1';return;}
  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
  const title=document.getElementById('labTitle'),text=document.getElementById('labText'),kicker=document.getElementById('labKicker'),counter=document.getElementById('labCounter'),progress=document.getElementById('labProgress');
  const chapters=[
