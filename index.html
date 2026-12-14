@@ -872,6 +872,22 @@ body{font-size:15px;line-height:1.78}
  .reel-phone{height:185px;max-height:185px}
 }
 
+
+/* Final iPhone safeguard: bypass the sticky cinematic panel on touch-sized screens */
+@media screen and (max-width: 700px), screen and (hover: none) and (pointer: coarse) {
+  #motion-lab,
+  #motion-lab .scroll-lab-track,
+  #motion-lab .scroll-lab-sticky {display:none!important;height:0!important;min-height:0!important;max-height:0!important;overflow:hidden!important}
+  #motion-lab + .ticker {display:block!important;position:relative!important;clear:both}
+  #services,#work,#digital-experiences,#about,#request,.contact,footer {display:block!important;visibility:visible!important;opacity:1!important}
+  .reveal,.reveal:not(.visible),.reveal.visible {
+    opacity:1!important;visibility:visible!important;transform:none!important;filter:none!important;
+    transition:none!important;animation:none!important
+  }
+  .work-card[hidden] {display:none!important}
+  body,main {height:auto!important;min-height:0!important;overflow:visible!important}
+}
+
 </style>
 </head>
 <body>
