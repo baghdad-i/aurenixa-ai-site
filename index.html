@@ -816,6 +816,62 @@ body{font-size:15px;line-height:1.78}
  .exp-copy h3{font-size:1.5rem}
 }
 
+
+/* AURENIXA responsive scroll-story repair */
+.lab-copy{max-width:500px}
+.lab-copy h2{font-size:clamp(2.7rem,5.1vw,5.25rem);line-height:1.13;letter-spacing:-.045em;max-width:10.5ch;text-wrap:balance}
+.lab-copy p{font-size:clamp(.88rem,1.05vw,1.05rem);line-height:1.85;max-width:390px}
+@media(max-width:850px){
+ .lab-copy h2{font-size:clamp(2.2rem,6.2vw,3.8rem);max-width:14ch;line-height:1.18}
+ .lab-copy p{font-size:.84rem;max-width:520px}
+}
+@media(max-width:640px){
+ /* Do not pin a 300vh animation on iPhone: show every project scene in normal document flow. */
+ .scroll-lab{overflow:visible}
+ .scroll-lab-track{height:auto!important;min-height:0}
+ .scroll-lab-sticky{position:relative!important;top:auto;height:auto!important;min-height:0!important;overflow:visible;display:flex;flex-direction:column;align-items:stretch;gap:14px;padding:62px 16px 38px}
+ .lab-topline,.lab-footer{left:16px;right:16px}
+ .lab-topline{top:18px}
+ .lab-footer{position:relative;inset:auto;margin-top:8px}
+ .lab-copy{order:0;max-width:100%;padding:0!important;align-self:stretch}
+ .lab-kicker{font-size:.58rem;margin-bottom:12px}
+ .lab-copy h2{font-size:clamp(1.9rem,8vw,2.55rem)!important;line-height:1.28;letter-spacing:-.035em;margin:0 0 10px;max-width:14ch}
+ .lab-copy p{font-size:.76rem;line-height:1.85;margin:0;max-width:100%}
+ .lab-progress{margin:12px 0 5px;width:100%}
+ .lab-hint{font-size:.61rem}
+ .lab-stage{order:1;display:grid;grid-template-columns:1fr;height:auto!important;min-height:0!important;gap:14px;perspective:none;align-self:stretch}
+ .lab-scene,.lab-scene-laptop,.lab-scene-can,.lab-scene-reel{
+   position:relative!important;inset:auto!important;display:block;grid-column:1;grid-row:auto;
+   width:100%;height:235px;min-height:0;margin:0;opacity:1!important;visibility:visible!important;
+   pointer-events:auto;transform:none!important;transition:none!important;overflow:hidden;
+ }
+ .lab-scene-laptop{height:220px}
+ .laptop-window{width:94%;transform:none!important}
+ .laptop-base{bottom:13%}
+ .lab-scene-can{display:grid;place-items:center}
+ .can-body{height:190px;width:105px;transform:rotate(7deg)!important}
+ .lab-scene-reel{display:grid;grid-template-columns:1fr .85fr;align-items:center;gap:8px;padding:8px}
+ .reel-phone{height:205px;min-height:0;max-height:205px}
+ .reel-side{min-width:0}
+ .reel-side strong{font-size:1.55rem;line-height:1.2;margin:10px 0}
+ .reel-side p{font-size:.68rem;line-height:1.7}
+ .reel-copy{top:13%;left:8%}
+ .reel-copy strong{font-size:1.45rem;margin:12px 0}
+ .lab-scene-can .can-tab{transform:rotate(48deg) translateY(-9px)}
+ .lab-scene-can .can-opening{opacity:1}
+ .lab-orbit{max-width:85%}
+ .lab-scene-laptop .laptop-screen{border-width:5px;border-bottom-width:8px;border-radius:10px}
+ .screen-content strong{font-size:1.8rem}
+ .screen-art{width:34%;height:72%;top:14%}
+}
+@media(max-width:380px){
+ .scroll-lab-sticky{padding-inline:13px}
+ .lab-copy h2{font-size:1.85rem!important}
+ .lab-scene,.lab-scene-laptop,.lab-scene-can,.lab-scene-reel{height:210px}
+ .lab-scene-laptop{height:195px}
+ .reel-phone{height:185px;max-height:185px}
+}
+
 </style>
 </head>
 <body>
