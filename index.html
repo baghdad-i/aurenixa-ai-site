@@ -28,6 +28,17 @@
  ],
  "knowsAbout":["تصميم المواقع الإلكترونية","التسويق الرقمي","الهوية البصرية","صناعة المحتوى","الفيديوهات القصيرة","إدارة علاقات العملاء CRM","الأتمتة"]
 }
+
+/* Pointer-driven depth for desktop; touch devices keep a stable, lightweight layout */
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches && window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+ document.querySelectorAll('[data-tilt]').forEach(card=>{
+  card.addEventListener('pointermove',e=>{
+   const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+   card.style.transform='perspective(1400px) rotateX('+((.5-y)*2.8)+'deg) rotateY('+((x-.5)*3.2)+'deg)';
+  });
+  card.addEventListener('pointerleave',()=>{card.style.transform='perspective(1400px) rotateX(0) rotateY(0)'});
+ });
+}
 </script>
 <meta property="og:title" content="AURENIXA — أفكار تتحول إلى حضور رقمي"><meta property="og:description" content="تصميم وتطوير رقمي بهوية مختلفة. بغداد، العراق."><meta property="og:url" content="https://aurenixaai.life/">
 <title>AURENIXA | وكالة تسويق رقمي وتصميم مواقع في بغداد، العراق</title>
@@ -107,6 +118,61 @@ img,svg,video,iframe{max-width:100%}
   #leadForm [hidden]{display:none!important}
   .form-intro{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
 }
+
+/* Immersive 3D website showcases */
+.immersive-showcase{background:#0b1511;position:relative;overflow:hidden}
+.immersive-showcase:before{content:"";position:absolute;width:60vw;height:60vw;max-width:760px;max-height:760px;border-radius:50%;background:radial-gradient(circle,#c9ec6010,transparent 68%);top:10%;left:-20%;pointer-events:none}
+.immersive-showcase .section-head h2 em{font-style:normal;color:var(--lime)}
+.experience-stack{display:grid;gap:26px;perspective:1400px}
+.experience-card{position:relative;min-height:440px;display:grid;grid-template-columns:.75fr 1.25fr;align-items:center;gap:36px;padding:46px;overflow:hidden;border:1px solid #ffffff20;background:linear-gradient(115deg,#182920,#101b16 68%);transform-style:preserve-3d;transition:border-color .4s,box-shadow .4s;isolation:isolate}
+.experience-card:hover{border-color:#d4f36a75;box-shadow:0 28px 90px #0005}
+.exp-copy{position:relative;z-index:2;transform:translateZ(35px)}
+.exp-tag{font:700 .65rem Manrope,sans-serif;letter-spacing:2px;color:var(--lime)}
+.exp-copy h3{font-size:clamp(2rem,4vw,3.3rem);line-height:1.35;margin:17px 0}
+.exp-copy p{font-size:.82rem;color:#aab8ad;max-width:330px}
+.exp-link{display:inline-flex;gap:18px;align-items:center;margin-top:18px;color:var(--lime);font-size:.78rem;border-bottom:1px solid #d4f36a66;padding-bottom:7px}
+.exp-link b{font:1.2rem Manrope}
+.exp-screen{height:330px;position:relative;overflow:hidden;box-shadow:0 35px 75px #0008;transform:translateZ(55px) rotateY(-5deg) rotateX(2deg);transition:transform .5s;transform-style:preserve-3d}
+.experience-card:hover .exp-screen{transform:translateZ(75px) rotateY(-1deg) rotateX(0)}
+.exp-browser{height:28px;background:#eee9df;display:flex;align-items:center;gap:5px;padding:0 12px;color:#374139}
+.exp-browser>span{width:6px;height:6px;border-radius:50%;background:#a2a69b}
+.exp-browser small{margin-right:auto;font:600 8px Manrope;letter-spacing:1px}
+.cafe-screen{background:#e8ddc8;color:#30251d}
+.cafe-hero{height:302px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 70% 50%,#c88c54 0,#8e5938 30%,#3b2a22 75%);padding:36px}
+.cafe-word{position:relative;z-index:2;color:#fff4df;font:800 clamp(2.4rem,5vw,4.6rem)/.82 Manrope;letter-spacing:-4px}
+.cafe-word i{font-family:Georgia,serif;font-weight:400;color:#e5c28e}
+.coffee-cup{position:absolute;width:180px;height:155px;border-radius:20px 20px 70px 70px;background:linear-gradient(100deg,#eee4d4,#fff9e9 45%,#c5b39a);right:17%;top:23%;transform:rotate(-12deg);box-shadow:25px 28px 45px #160e0a88}
+.coffee-cup:after{content:"";position:absolute;width:58px;height:72px;border:13px solid #e8dece;border-left:0;border-radius:0 50% 50% 0;right:-48px;top:35px}
+.coffee-liquid{position:absolute;inset:0 0 auto;height:22px;border-radius:50%;background:#4a281b;border:5px solid #e8dece}
+.cafe-foot{position:absolute;bottom:22px;left:36px;color:#f5e8d0;font:600 9px Manrope;letter-spacing:2px}
+.screen-stamp{position:absolute;bottom:17px;right:20px;font:700 8px Manrope;color:#f5e8d0;letter-spacing:2px}
+.exp-stay{background:linear-gradient(115deg,#192a28,#101a19)}
+.stay-screen{background:#e9e3d6;color:#293d39}
+.stay-nav,.shop-nav{height:38px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;font:800 12px Manrope;letter-spacing:2px}
+.stay-nav small,.shop-nav small{font:600 7px Manrope;letter-spacing:1px}
+.stay-image{height:245px;position:relative;overflow:hidden;background:linear-gradient(180deg,#b5c8c0 0%,#e6c6a0 47%,#536d68 48%,#203f3b 100%)}
+.sun-disc{position:absolute;width:100px;height:100px;border-radius:50%;background:#f4d8a2;top:23px;right:18%;box-shadow:0 0 70px #f4d8a277}
+.stay-pool{position:absolute;bottom:-45px;left:-5%;width:110%;height:125px;background:linear-gradient(180deg,#83b8b0,#2c6763);transform:rotate(-5deg);border-top:5px solid #f0dfc2}
+.stay-title{position:absolute;top:48px;left:35px;color:#243b36;font:500 clamp(1.7rem,3.5vw,3rem)/1.05 Georgia;letter-spacing:-1px}
+.stay-title i{color:#fff8e9;font-weight:400}
+.stay-image>span{position:absolute;left:38px;bottom:22px;font:700 8px Manrope;letter-spacing:2px;color:#fff}
+.stay-bottom{height:42px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;font:700 8px Manrope;letter-spacing:1px}
+.exp-shop{background:linear-gradient(115deg,#28221e,#151713)}
+.shop-screen{background:#e8e4da;color:#202820}
+.shop-nav{height:42px}
+.shop-body{height:245px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:18px 30px;background:linear-gradient(120deg,#f3efe7,#d7d5c9)}
+.shop-copy small{font:700 7px Manrope;letter-spacing:1.5px;color:#7a806f}
+.shop-copy strong{display:block;font:700 clamp(1.8rem,3.8vw,3.4rem)/.92 Georgia;margin:12px 0}
+.shop-copy strong i{color:#9a7958}
+.shop-copy span{display:block;font:10px Georgia;color:#72796e}
+.shop-copy button{margin-top:15px;background:#28352b;color:#f3efe7;border:0;padding:9px 12px;font:700 7px Manrope;letter-spacing:1px}
+.product-shape{justify-self:center;position:relative;width:105px;height:160px;border-radius:28px 28px 35px 35px;background:linear-gradient(100deg,#d9c6a5,#f4e9d4 45%,#9f8568);box-shadow:20px 25px 35px #39362b44;transform:rotate(8deg)}
+.product-shape:after{content:"FORME";position:absolute;top:70px;left:0;right:0;text-align:center;font:700 11px Manrope;letter-spacing:2px;color:#64533e}
+.product-cap{position:absolute;top:-18px;left:35px;width:35px;height:23px;border-radius:5px 5px 2px 2px;background:#8b7357}
+.shop-bottom{height:38px;padding:10px 18px;font:700 8px Manrope;letter-spacing:2px}
+.exp-orbit{position:absolute;width:360px;height:360px;border:1px solid #d4f36a25;border-radius:50%;left:-180px;bottom:-250px;transform:translateZ(-20px);pointer-events:none}
+@media(max-width:760px){.experience-card{grid-template-columns:1fr;gap:20px;padding:25px 18px;min-height:0}.exp-copy h3{font-size:2rem;margin:10px 0}.exp-copy p{font-size:.77rem}.exp-screen{height:270px;transform:none}.experience-card:hover .exp-screen{transform:none}.cafe-hero{height:242px;padding:28px}.coffee-cup{width:125px;height:120px;right:12%;top:28%}.coffee-cup:after{width:40px;height:55px;right:-34px;border-width:9px}.cafe-word{font-size:2.6rem}.stay-image{height:205px}.shop-body{height:205px;padding:15px}.shop-copy strong{font-size:2rem}.product-shape{width:80px;height:130px}.experience-stack{gap:17px}}
+@media(prefers-reduced-motion:reduce){.experience-card,.exp-screen{transition:none!important;transform:none!important}}
 </style>
 </head>
 <body>
@@ -126,6 +192,43 @@ img,svg,video,iframe{max-width:100%}
 <article class="work-card reveal" data-kind="web"><div class="work-visual mock-web"><div class="browser"><div class="browser-top"><i></i><i></i><i></i></div><div class="browser-body"><small>YOUR NEXT CHAPTER</small><b>حضور رقمي<br>يشبه طموحك.</b><span>تجربة موقع بسيطة وواضحة لكل شاشة.</span><em>اكتشف المزيد ↗</em></div></div></div><div class="work-info"><div><h3>واجهة موقع شركة</h3><p>تصميم متجاوب يوازن بين الهوية وسهولة الاستخدام.</p></div><span class="work-type">WEB DESIGN</span></div></article>
 <article class="work-card reveal" data-kind="motion"><div class="work-visual mock-motion"><div class="motion-tile"><small>01 / NEW</small><b>خلّي<br>منتجك<br>يحچي.</b><small>REELS IDEA</small></div><div class="motion-tile"><small>02 / DROP</small><b>تفاصيل<br>تشدّ<br>الانتباه.</b><small>MOTION</small></div><div class="motion-tile"><small>03 / NOW</small><b>فكرة<br>تتحرك<br>وتوصل.</b><small>CAMPAIGN</small></div></div><div class="work-info"><div><h3>مفاهيم فيديو وموشن</h3><p>لوحات إبداعية متحركة لأفكار الحملات والريلز.</p></div><span class="work-type">MOTION STUDY</span></div></article>
 </div><p class="note">تنويه: المعروض هنا نماذج تصورية لعرض أسلوب التصميم، وليست أعمالاً منفذة لعملاء حقيقيين.</p></div></section>
+<section class="immersive-showcase" id="digital-experiences">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><div class="eyebrow">03 / تجارب رقمية نصنعها</div><h2>مو مجرد صفحات.<br><em>تجارب تنحسّ.</em></h2></div>
+      <p>من أول حركة إلى آخر تفصيلة، نصمم واجهات تخلي مشروعك يترك انطباعاً من أول زيارة. هذه اتجاهات تصميم تصورية وليست مواقع عملاء منشورة.</p>
+    </div>
+    <div class="experience-stack">
+      <article class="experience-card exp-cafe reveal" data-tilt>
+        <div class="exp-copy"><span class="exp-tag">01 / HOSPITALITY</span><h3>مساحة رقمية<br>تفتح الشهية.</h3><p>موقع للمطاعم والكافيهات يجمع المنيو، الأجواء، الموقع والحجز بتجربة سهلة على الموبايل.</p><a href="#request" class="exp-link">صمّم موقع مطعمك <b>↗</b></a></div>
+        <div class="exp-screen cafe-screen" aria-label="تصور واجهة موقع كافيه">
+          <div class="exp-browser"><span></span><span></span><span></span><small>MENU&nbsp;&nbsp; OUR STORY&nbsp;&nbsp; FIND US</small></div>
+          <div class="cafe-hero"><div class="cafe-word">SLOW<br><i>coffee.</i></div><div class="coffee-cup"><div class="coffee-liquid"></div></div><div class="cafe-foot">GOOD COFFEE. SLOW MOMENTS.</div></div>
+          <div class="screen-stamp">BAGHDAD · 2026</div>
+        </div>
+        <div class="exp-orbit"></div>
+      </article>
+      <article class="experience-card exp-stay reveal" data-tilt>
+        <div class="exp-copy"><span class="exp-tag">02 / LIFESTYLE</span><h3>كل صورة<br>تحچي قصة.</h3><p>تجربة بصرية للضيافة والعقارات والعلامات الراقية، بصور كبيرة ومساحات أنيقة وتفاصيل محسوبة.</p><a href="#request" class="exp-link">طوّر حضور علامتك <b>↗</b></a></div>
+        <div class="exp-screen stay-screen" aria-label="تصور واجهة موقع ضيافة فاخر">
+          <div class="stay-nav">AZURE <small>STAYS&nbsp;&nbsp;&nbsp; EXPERIENCES&nbsp;&nbsp;&nbsp; CONTACT</small></div>
+          <div class="stay-image"><div class="sun-disc"></div><div class="stay-pool"></div><div class="stay-title">A quieter<br><i>kind of luxury.</i></div><span>ESCAPE THE ORDINARY</span></div>
+          <div class="stay-bottom"><b>01 — PRIVATE RETREATS</b><span>DISCOVER ↗</span></div>
+        </div>
+        <div class="exp-orbit"></div>
+      </article>
+      <article class="experience-card exp-shop reveal" data-tilt>
+        <div class="exp-copy"><span class="exp-tag">03 / COMMERCE</span><h3>منتجك يستحق<br>واجهة تبيعه.</h3><p>متاجر إلكترونية واضحة وسريعة، تعرض منتجاتك بطريقة جذابة وتسهّل على الزبون اتخاذ القرار.</p><a href="#request" class="exp-link">ابدأ متجرك الإلكتروني <b>↗</b></a></div>
+        <div class="exp-screen shop-screen" aria-label="تصور واجهة متجر إلكتروني">
+          <div class="shop-nav">FORME <small>SHOP&nbsp;&nbsp; COLLECTIONS&nbsp;&nbsp; ABOUT</small><b> BAG (02)</b></div>
+          <div class="shop-body"><div class="shop-copy"><small>OBJECTS FOR EVERY DAY</small><strong>Made to<br>be <i>kept.</i></strong><span>Thoughtful design. Lasting details.</span><button type="button" tabindex="-1">EXPLORE COLLECTION ↗</button></div><div class="product-shape"><div class="product-cap"></div></div></div>
+          <div class="shop-bottom">NEW COLLECTION&nbsp;&nbsp; / &nbsp;&nbsp; 2026</div>
+        </div>
+        <div class="exp-orbit"></div>
+      </article>
+    </div>
+  </div>
+</section>
 <section id="about"><div class="wrap about-grid"><div class="about-art reveal"><div class="about-mark">AX.</div></div><div class="about-copy reveal"><div class="eyebrow">03 / فلسفتنا</div><h2>نؤمن أن التفاصيل الصغيرة تصنع فرقاً كبيراً.</h2><p>AURENIXA استوديو إبداع رقمي من بغداد. نحب الشغل الواضح، والتصميم اللي عنده سبب، والتقنية اللي تحل مشكلة حقيقية. نسمع فكرتك، نفهم جمهورك، ونبني تجربة تناسب مشروعك — مو قالب مكرر.</p><div class="about-points"><span>✳ تفكير إبداعي</span><span>↗ تصميم متجاوب</span><span>⌁ حلول عملية</span><span>◉ اهتمام بالتفاصيل</span></div></div></div></section>
 <section class="time-section"><div class="wrap time-grid"><div class="time-card reveal"><svg class="clock" viewBox="0 0 200 200" role="img" aria-label="ساعة تناظرية بتوقيت بغداد"><circle cx="100" cy="100" r="91" fill="#1b2d25" stroke="#d4f36a" stroke-width="1.5"/><circle cx="100" cy="100" r="83" fill="none" stroke="#ffffff30"/><g id="clockTicks" stroke="#d8e2d5" stroke-width="2"></g><g fill="#f3f5e9" font-size="12" text-anchor="middle" dominant-baseline="middle"><text x="100" y="31">12</text><text x="169" y="104">3</text><text x="100" y="176">6</text><text x="31" y="104">9</text></g><path id="hourHand" d="M100 103 L100 62" stroke="#d4f36a" stroke-width="5" stroke-linecap="round"/><path id="minuteHand" d="M100 105 L100 43" stroke="#f4f3e9" stroke-width="3" stroke-linecap="round"/><path id="secondHand" d="M100 112 L100 34" stroke="#ff875e" stroke-width="1.5" stroke-linecap="round"/><circle cx="100" cy="100" r="5" fill="#ff875e"/></svg><div class="time-copy"><small>وقت بغداد المحلي</small><h3 id="baghdadTime">--:--:--</h3><p id="baghdadDate">جارٍ تحميل التاريخ…</p></div></div><div class="time-card reveal"><div><div class="weather-temp" id="weatherTemp">--°</div><div class="time-copy"><small>الطقس في بغداد</small><h3 id="weatherCondition">جارٍ تحديث الطقس…</h3><p id="weatherUpdated">المصدر: Open-Meteo</p><div class="weather-details"><span>رطوبة <b id="weatherHumidity">--</b></span><span>رياح <b id="weatherWind">--</b></span></div></div></div></div></div></section>
 <section class="process" id="process"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">04 / شلون نشتغل</div><h2>خطوات مرتبة.<br>ونتيجة إلها معنى.</h2></div><p>من أول تواصل إلى التسليم، نخلي الصورة واضحة ونتفق على المطلوب قبل التنفيذ.</p></div><div class="process-grid"><article class="process-card reveal"><strong>01</strong><h3>نسمع فكرتك</h3><p>نفهم طبيعة مشروعك، جمهورك والنتيجة اللي تريد توصللها.</p></article><article class="process-card reveal"><strong>02</strong><h3>نرسم الاتجاه</h3><p>نحدد النطاق والأسلوب البصري والخطوات والمدة والتكلفة.</p></article><article class="process-card reveal"><strong>03</strong><h3>نصمم ونطوّر</h3><p>ننّفذ ونشاركك المخرجات للمراجعة والتحسين حسب الاتفاق.</p></article></div></div></section>
