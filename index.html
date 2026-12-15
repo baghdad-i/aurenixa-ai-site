@@ -1159,6 +1159,116 @@ footer{border-top:1px solid rgba(142,126,255,.2)}
 /* Service page pathways */
 .service-detail-link{display:inline-flex;align-items:center;gap:8px;margin-top:18px;color:#8cecff;font-size:.78rem;font-weight:600;text-decoration:none;transition:gap .25s,color .25s}
 .service-detail-link:hover{gap:14px;color:#b9a6ff}
+
+/* Mobile-only home hero refinement — desktop layout remains unchanged */
+@media screen and (max-width:700px){
+  .hero{
+    min-height:0!important;
+    padding:0!important;
+    overflow:hidden!important;
+  }
+  .hero:after{inset:8px 7px!important;border-radius:22px!important}
+  .hero-grid{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+    gap:0!important;
+    min-height:0!important;
+    padding:clamp(28px,7vw,42px) 0 22px!important;
+  }
+  .hero-copy{
+    width:100%!important;
+    max-width:none!important;
+    padding:5px 0 0!important;
+    text-align:right!important;
+  }
+  .hero .kicker{
+    justify-content:flex-start!important;
+    gap:9px!important;
+    font-size:.62rem!important;
+    letter-spacing:1.2px!important;
+    line-height:1.6!important;
+  }
+  .hero .kicker:before{width:24px!important;flex:0 0 24px}
+  .hero h1{
+    max-width:100%!important;
+    margin:15px 0 13px!important;
+    font-size:clamp(2.15rem,8.5vw,3.15rem)!important;
+    line-height:1.28!important;
+    letter-spacing:-.9px!important;
+    text-wrap:pretty!important;
+    overflow-wrap:normal!important;
+  }
+  .hero-copy>p{
+    max-width:100%!important;
+    margin:0!important;
+    font-size:clamp(.78rem,3.35vw,.9rem)!important;
+    line-height:1.9!important;
+    color:#c8ccdc!important;
+  }
+  .hero .actions{
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    align-items:stretch!important;
+    gap:9px!important;
+    margin:17px 0 0!important;
+  }
+  .hero .btn{
+    min-width:0!important;
+    min-height:48px!important;
+    padding:10px 8px!important;
+    border-radius:13px!important;
+    font-size:clamp(.7rem,3vw,.8rem)!important;
+    line-height:1.45!important;
+    text-align:center!important;
+    white-space:normal!important;
+  }
+  .hero-meta{
+    display:flex!important;
+    justify-content:flex-start!important;
+    flex-wrap:wrap!important;
+    gap:8px 13px!important;
+    margin:15px 0 0!important;
+    font-size:.61rem!important;
+    line-height:1.6!important;
+  }
+  .hero .art-stage,
+  .hero-scene{
+    display:block!important;
+    width:100%!important;
+    min-height:0!important;
+    height:clamp(245px,68vw,300px)!important;
+    margin:12px 0 0!important;
+    overflow:hidden!important;
+    isolation:isolate!important;
+    filter:drop-shadow(0 14px 38px rgba(88,103,255,.16))!important;
+  }
+  .hero-scene .scene-core{width:clamp(126px,39vw,154px)!important;height:clamp(126px,39vw,154px)!important}
+  .hero-scene .scene-halo{width:clamp(205px,65vw,255px)!important;height:clamp(205px,65vw,255px)!important}
+  .hero-scene .scene-ring.ring-a,.hero-scene .scene-ring.ring-b{width:clamp(220px,70vw,280px)!important}
+  .hero-scene .scene-ring.ring-c{width:clamp(180px,56vw,220px)!important;height:clamp(180px,56vw,220px)!important}
+  .hero-scene .scene-card{display:none!important}
+  .hero-scene .floating-preview{padding:9px 10px!important;gap:5px!important;border-radius:11px!important}
+  .hero-scene .preview-web{width:clamp(105px,32vw,128px)!important;left:1%!important;top:8%!important}
+  .hero-scene .preview-ad{width:clamp(100px,30vw,120px)!important;right:0!important;bottom:7%!important}
+  .hero-scene .preview-social{width:clamp(78px,24vw,94px)!important;right:3%!important;top:1%!important}
+  .hero-scene .floating-preview b{font-size:clamp(.68rem,2.7vw,.82rem)!important;line-height:1.25!important}
+  .hero-scene .floating-preview small{font-size:.39rem!important;letter-spacing:1px!important}
+  .hero-scene .floating-preview span{font-size:.39rem!important}
+  .hero-scene .art-label{left:2%!important;bottom:2%!important;font-size:.57rem!important}
+  .hero-scene .art-label b{font-size:.78rem!important}
+  .hero-scene .art-index{top:2%!important;right:1%!important;font-size:.52rem!important;letter-spacing:1.2px!important}
+  .hero-scene .scene-coordinate{display:none!important}
+}
+@media screen and (max-width:390px){
+  .hero-grid{padding-top:25px!important;padding-bottom:16px!important}
+  .hero h1{font-size:clamp(2rem,8.2vw,2.35rem)!important;line-height:1.3!important}
+  .hero .actions{grid-template-columns:1fr!important}
+  .hero .btn{min-height:46px!important}
+  .hero .art-stage,.hero-scene{height:238px!important;margin-top:8px!important}
+  .hero-scene .preview-ad{bottom:5%!important}
+}
+
 </style>
 </head>
 <body>
